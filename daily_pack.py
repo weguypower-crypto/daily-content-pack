@@ -874,7 +874,7 @@ def scan_collabs(today: datetime, news_items: list[dict]) -> dict:
             )
             log(f"collab FAIL {src['brand']} ({status})")
             continue
-        text = strip_html(body)
+        text = body if src.get("kind") == "cards" else strip_html(body)
         digest = hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
         current[src["url"]] = digest
         changed = previous.get(src["url"]) not in (None, digest)
