@@ -750,37 +750,82 @@ def render_page(url: str):
     """Render a page in a real browser (Playwright) and return its visible text."""
     try:
         from playwright.sync_api import sync_playwright
-    except Exception as exc:
+    except Exception as exc:  # noqa: BLE001
         return None, f"playwright missing ({type(exc).__name__})"
-    try:
-        with sync_playwright() as pw:
-            browser = pw.chromium.launch()
-            page = browser.new_page(user_agent=UA, viewport={"width": 412, "height": 915})
-            page.goto(url, wait_until="networkidle", timeout=60000)
-            page.wait_for_timeout(3000)
-            text = page.inner_text("body")
-            browser.close()
-            return text, "rendered"
-    except Exception as exc:
-        return None, f"render failed ({type(exc).__name__}: {str(exc)[:80]})"
+    last = "unknown"
+    for _ in range(2):
+        try:
+            with sync_playwright() as pw:
+                browser = pw.chromium.launch(args=["--no-sandbox", "--disable-dev-shm-usage"])
+                page = browser.new_page(user_agent=UA, viewport={"width": 412, "height": 915})
+                page.goto(url, wait_until="domcontentloaded", timeout=45000)
+                try:
+                    page.wait_for_function(
+                        "() => document.body && /collaboration|official form|casting/i.test(document.body.innerText)",
+                        timeout=40000,
+                    )
+                except Exception:  # noqa: BLE001
+                    last = "cards did not appear"
+                for _ in range(4):
+                    page.mouse.wheel(0, 1800)
+                    page.wait_for_timeout(700)
+                page.wait_for_timeout(1500)
+                text = page.inner_text("body")
+                browser.close()
+            if text and re.search(r"collaboration|official form|casting", text, re.I):
+                return text, "rendered"
+            last = last if last != "unknown" else "rendered but no cards"
+        except Exception as exc:  # noqa: BLE001
+            last = f"render failed ({type(exc).__name__}: {str(exc)[:80]})"
+    return None, last
 
 
 def parse_offers(text: str):
+    """Pull the offer cards out of a rendered collab board."""
+    lines = [" ".join(raw.split()) for raw in text.split("\n")]
+    lines = [line for line in lines if line]
+    title_re = re.compile(r"(collaboration|official form|pr package|creator program|casting|barter campaign)\b", re.I)
     offers = []
-    for raw in text.split("\n"):
-        line = " ".join(raw.split())
-        if len(line) < 12 or len(line) > 400:
+    for idx, line in enumerate(lines):
+        if len(line) < 10 or len(line) > 140 or not title_re.search(line):
             continue
-        if not re.search(r"(collaboration|collab|official form|casting)", line, re.I):
+        if re.fullmatch(r"(paid|barter)\s+collaborations?", line, re.I):
             continue
-        rule = OFFER_RE.search(line)
-        pay = PAY_RE.search(line)
-        kind = "Barter" if re.search(r"barter", line, re.I) else ("Paid" if re.search(r"paid", line, re.I) else "Unclear")
-        brand = re.split(r"\s+(?:official|paid|barter|collab)", line, maxsplit=1, flags=re.I)[0][:60].strip(" -|")
-        offers.append({"brand": brand or line[:40], "kind": kind, "pays": pay.group(0).strip() if pay else "",
-                       "follower_rule": rule.group(0) if rule else "not stated",
-                       "no_minimum": bool(rule and re.search(r"no followers?", rule.group(0), re.I)),
-                       "line": line[:220]})
+        block = lines[idx + 1: idx + 8]
+        brand = ""
+        kind = ""
+        pays = ""
+        rule = "not stated"
+        badge = ""
+        for item in block:
+            if title_re.search(item):
+                break
+            if not brand and not re.fullmatch(r"(paid|barter|ugc|new)", item, re.I) and not re.search(r"\u20b9|followers?", item, re.I):
+                brand = item
+                continue
+            if re.fullmatch(r"(paid|barter|ugc)", item, re.I) and not kind:
+                kind = item.title()
+            elif re.search(r"followers?", item, re.I) and rule == "not stated":
+                rule = item
+            elif re.search(r"\u20b9|worth|upto|rs\.?\s*\d", item, re.I) and not pays:
+                pays = item
+            elif re.search(r"early access|pro members|^new$", item, re.I) and not badge:
+                badge = item
+        if not kind:
+            kind = "Barter" if re.search(r"barter", line, re.I) else ("Paid" if re.search(r"paid", line, re.I) else "Unclear")
+        pro_only = bool(re.search(r"early access|pro members", badge, re.I))
+        if pro_only:
+            rule = (rule + " \u00b7 Pro early access (paid tier)").strip(" \u00b7")
+        offers.append({
+            "brand": brand or line[:60],
+            "title": line[:160],
+            "kind": kind,
+            "pays": pays,
+            "follower_rule": rule,
+            "no_minimum": bool(re.search(r"no followers?", rule, re.I)),
+            "pro_only": pro_only,
+            "line": line[:220],
+        })
     seen, unique = set(), []
     for offer in offers:
         key = (offer["brand"].lower(), offer["follower_rule"].lower())
