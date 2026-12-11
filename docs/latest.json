@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T09:23:26.768306+05:30",
+  "generated_at": "2026-12-11T09:24:21.331877+05:30",
   "language": "Malayalam",
   "drafts": [
     {
@@ -484,7 +484,7 @@
     "card ok hiring.png",
     "cyravo: 2 trend matches",
     "card ok cyravo.png",
-    "collab render CollabForms by Collancer -> playwright missing (ModuleNotFoundError)",
+    "collab render CollabForms by Collancer -> render failed (TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.co)",
     "collab ok CollabForms by Collancer (5505 chars, changed=False)",
     "collab ok Influencers of India (3476 chars, changed=False)",
     "collab ok The Influencer Program casting calls (32452 chars, changed=False)",
