@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T00:32:42.123839+05:30",
+  "generated_at": "2026-12-12T00:37:31.434503+05:30",
   "language": "English",
   "drafts": [
     {
@@ -310,7 +310,7 @@
         "brand": "CollabForms by Collancer",
         "url": "https://www.collabformsbycollancer.online/",
         "status": "read ok",
-        "changed": true,
+        "changed": false,
         "found": [
           "no follower",
           "barter",
@@ -326,7 +326,7 @@
         "brand": "Influencers of India",
         "url": "https://www.influencersinindia.com/",
         "status": "read ok",
-        "changed": true,
+        "changed": false,
         "found": [
           "product",
           "ugc"
@@ -338,7 +338,7 @@
         "brand": "The Influencer Program casting calls",
         "url": "https://theinfluencerprogram.com/casting-calls/",
         "status": "read ok",
-        "changed": true,
+        "changed": false,
         "found": [
           "no follower",
           "paid",
@@ -444,7 +444,7 @@
         "source": "CollabForms by Collancer",
         "url": "https://www.collabformsbycollancer.online/",
         "key": "b3a8c016bba9",
-        "new": true
+        "new": false
       },
       {
         "brand": "Moody Skincare",
@@ -653,7 +653,7 @@
     {
       "name": "Google News (niches)",
       "ok": true,
-      "detail": "861 items"
+      "detail": "923 items"
     },
     {
       "name": "Hacker News",
@@ -675,7 +675,7 @@
     "news ok 'rare plants India nursery' -> 79",
     "news ok 'Kerala startup app launch' -> 79",
     "news ok 'small business website India' -> 77",
-    "news FAIL 'RTO services online Kerala' (HTTP 429)",
+    "news ok 'RTO services online Kerala' -> 62",
     "news ok 'work from home jobs India' -> 100",
     "news ok 'remote sales jobs India hiring' -> 77",
     "news ok 'micro saas acquisition' -> 57",
@@ -693,9 +693,9 @@
     "cyravo: 2 trend matches",
     "card ok cyravo.png",
     "collab render CollabForms by Collancer -> rendered",
-    "collab ok CollabForms by Collancer (7540 chars, changed=True)",
-    "collab ok Influencers of India (3476 chars, changed=True)",
-    "collab ok The Influencer Program casting calls (35421 chars, changed=True)",
+    "collab ok CollabForms by Collancer (7540 chars, changed=False)",
+    "collab ok Influencers of India (3476 chars, changed=False)",
+    "collab ok The Influencer Program casting calls (35421 chars, changed=False)",
     "collab offers: 29 parsed, 15 pass the follower filter"
   ]
 }
