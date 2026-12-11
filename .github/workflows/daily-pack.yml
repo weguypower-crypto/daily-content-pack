@@ -33,7 +33,11 @@ jobs:
         run: python -m pip install --quiet pillow
 
       - name: Build the pack
-        run: python daily_pack.py
+        run: |
+          # the repo files landed with upload prefixes; normalise the names the script expects
+          [ -f 1-daily_pack.py ] && mv 1-daily_pack.py daily_pack.py || true
+          [ -f 2-config.json ] && mv 2-config.json config.json || true
+          python daily_pack.py
 
       - name: Commit the pack
         run: |
