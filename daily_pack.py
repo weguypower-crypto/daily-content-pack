@@ -742,6 +742,55 @@ def strip_html(text: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(text)).strip()
 
 
+OFFER_RE = re.compile(r"(no followers? criteria|minimum\s*[\d.,]+\s*k?\s*followers?)", re.I)
+PAY_RE = re.compile(r"(?:paid\s*)?(?:upto\s*)?₹\s*[\d.,]+(?:\s*\+\s*₹?\s*[\d.,]+[^\n]{0,40})?", re.I)
+
+
+def render_page(url: str):
+    """Render a page in a real browser (Playwright) and return its visible text."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except Exception as exc:
+        return None, f"playwright missing ({type(exc).__name__})"
+    try:
+        with sync_playwright() as pw:
+            browser = pw.chromium.launch()
+            page = browser.new_page(user_agent=UA, viewport={"width": 412, "height": 915})
+            page.goto(url, wait_until="networkidle", timeout=60000)
+            page.wait_for_timeout(3000)
+            text = page.inner_text("body")
+            browser.close()
+            return text, "rendered"
+    except Exception as exc:
+        return None, f"render failed ({type(exc).__name__}: {str(exc)[:80]})"
+
+
+def parse_offers(text: str):
+    offers = []
+    for raw in text.split("\n"):
+        line = " ".join(raw.split())
+        if len(line) < 12 or len(line) > 400:
+            continue
+        if not re.search(r"(collaboration|collab|official form|casting)", line, re.I):
+            continue
+        rule = OFFER_RE.search(line)
+        pay = PAY_RE.search(line)
+        kind = "Barter" if re.search(r"barter", line, re.I) else ("Paid" if re.search(r"paid", line, re.I) else "Unclear")
+        brand = re.split(r"\s+(?:official|paid|barter|collab)", line, maxsplit=1, flags=re.I)[0][:60].strip(" -|")
+        offers.append({"brand": brand or line[:40], "kind": kind, "pays": pay.group(0).strip() if pay else "",
+                       "follower_rule": rule.group(0) if rule else "not stated",
+                       "no_minimum": bool(rule and re.search(r"no followers?", rule.group(0), re.I)),
+                       "line": line[:220]})
+    seen, unique = set(), []
+    for offer in offers:
+        key = (offer["brand"].lower(), offer["follower_rule"].lower())
+        if key in seen:
+            continue
+        seen.add(key)
+        unique.append(offer)
+    return unique
+
+
 def scan_collabs(today: datetime, news_items: list[dict]) -> dict:
     cfg = CFG["collabs"]
     STATE.mkdir(parents=True, exist_ok=True)
@@ -755,8 +804,16 @@ def scan_collabs(today: datetime, news_items: list[dict]) -> dict:
 
     rows = []
     current = {}
+    all_offers = []
     for src in cfg["sources"]:
-        body, status = fetch(src["url"], tries=1)
+        body, status = None, "skipped"
+        if src.get("kind") == "cards":
+            text, how = render_page(src["url"])
+            log(f"collab render {src['brand']} -> {how}")
+            if text:
+                body, status = text, "200"
+        if body is None:
+            body, status = fetch(src["url"], tries=1)
         if not body:
             rows.append(
                 {
@@ -778,6 +835,11 @@ def scan_collabs(today: datetime, news_items: list[dict]) -> dict:
         lowered = text.lower()
         found = [w for w in cfg["keep_words"] if w in lowered]
         blocked = [w for w in cfg["exclude_words"] if w in lowered]
+        if src.get("kind") == "cards":
+            for offer in parse_offers(text):
+                offer["source"] = src["brand"]
+                offer["url"] = src["url"]
+                all_offers.append(offer)
         rows.append(
             {
                 "brand": src["brand"],
@@ -793,6 +855,23 @@ def scan_collabs(today: datetime, news_items: list[dict]) -> dict:
 
     state_file.write_text(json.dumps(current, indent=2), encoding="utf-8")
 
+    offers_file = STATE / "offers.json"
+    previous_offers = set()
+    if offers_file.exists():
+        try:
+            previous_offers = set(json.loads(offers_file.read_text(encoding="utf-8")))
+        except Exception:
+            previous_offers = set()
+    seen_now = []
+    for offer in all_offers:
+        key = hashlib.sha1((offer["brand"] + "|" + offer["line"]).encode("utf-8")).hexdigest()[:12]
+        offer["key"] = key
+        offer["new"] = key not in previous_offers
+        seen_now.append(key)
+    offers_file.write_text(json.dumps(sorted(set(seen_now) | previous_offers), indent=2), encoding="utf-8")
+    kept = [o for o in all_offers if o["no_minimum"] or o["follower_rule"] == "not stated"]
+    log(f"collab offers: {len(all_offers)} parsed, {len(kept)} pass the follower filter")
+
     leads = []
     for item in news_items:
         leads.append(
@@ -804,7 +883,7 @@ def scan_collabs(today: datetime, news_items: list[dict]) -> dict:
             }
         )
 
-    return {"rows": rows, "leads": leads[:12], "rules": cfg["rules"]}
+    return {"rows": rows, "leads": leads[:12], "rules": cfg["rules"], "offers": kept[:20]}
 
 
 # --------------------------------------------------------------------------
@@ -924,11 +1003,25 @@ a {{ color:#a11111; }}
         f"<tr><td><a href='{esc(l['link'])}'>{esc(l['title'][:110])}</a></td><td>{esc(l['source'])} {esc(l['date'])}</td></tr>"
         for l in collabs["leads"]
     )
+    offers_html = ""
+    for offer in collabs.get("offers", []):
+        chip = "<span class='bad'>NEW</span>" if offer.get("new") else "<span class='meta'>seen before</span>"
+        offers_html += (
+            f"<tr><td><strong>{esc(offer['brand'])}</strong><br>{chip}"
+            f"<br><span class='meta'>{esc(offer['source'])}</span></td>"
+            f"<td>{esc(offer['kind'])}<br>{esc(offer['pays'] or '-')}"
+            f"<br><span class='tag'>{esc(offer['follower_rule'])}</span></td></tr>"
+        )
+    if not offers_html:
+        offers_html = "<tr><td colspan='2'>No offers parsed from the boards this run.</td></tr>"
     rules_html = "".join(f"<li>{esc(r)}</li>" for r in collabs["rules"])
     parts.append(
         f"""<section>
 <h2>🤝 Brand collabs, no follower criteria</h2>
 <p class="meta">Fetched every run. "CHANGED" means the page content moved since yesterday, so it is worth a look.</p>
+<h3>Offers on the board today</h3>
+<table><tr><th>Brand</th><th>Deal</th></tr>{offers_html}</table>
+<h3>Sources checked</h3>
 <table><tr><th>Source</th><th>State</th></tr>{rows_html}</table>
 <h3>Filter applied</h3>
 <ul class="hooks">{rules_html}</ul>
