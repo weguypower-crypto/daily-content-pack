@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T16:13:28.087883+05:30",
+  "generated_at": "2026-12-11T16:14:26.140202+05:30",
   "language": "Malayalam",
   "drafts": [
     {
@@ -313,7 +313,7 @@
         "brand": "CollabForms by Collancer",
         "url": "https://www.collabformsbycollancer.online/",
         "status": "read ok",
-        "changed": true,
+        "changed": false,
         "found": [
           "no follower",
           "barter",
@@ -329,7 +329,7 @@
         "brand": "Influencers of India",
         "url": "https://www.influencersinindia.com/",
         "status": "read ok",
-        "changed": true,
+        "changed": false,
         "found": [
           "product",
           "ugc"
@@ -341,7 +341,7 @@
         "brand": "The Influencer Program casting calls",
         "url": "https://theinfluencerprogram.com/casting-calls/",
         "status": "read ok",
-        "changed": true,
+        "changed": false,
         "found": [
           "no follower",
           "paid",
@@ -696,9 +696,9 @@
     "cyravo: 2 trend matches",
     "card ok cyravo.png",
     "collab render CollabForms by Collancer -> rendered",
-    "collab ok CollabForms by Collancer (7433 chars, changed=True)",
-    "collab ok Influencers of India (3476 chars, changed=True)",
-    "collab ok The Influencer Program casting calls (32384 chars, changed=True)",
+    "collab ok CollabForms by Collancer (7433 chars, changed=False)",
+    "collab ok Influencers of India (3476 chars, changed=False)",
+    "collab ok The Influencer Program casting calls (32384 chars, changed=False)",
     "collab offers: 29 parsed, 15 pass the follower filter"
   ]
 }

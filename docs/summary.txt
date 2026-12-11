@@ -3,4 +3,4 @@ Daily content pack 11 Dec 2026 (Malayalam day)
 - Apps and website service: It runs on a 4 GB Android phone, not a laptop.
 - Hiring: 22% commission, explained with real numbers.
 - CYRAVO (app for sale): I built a security scanner with no laptop and free tools.
-- Collabs: 3 source(s) changed, 12 news leads
+- Collabs: 0 source(s) changed, 12 news leads
