@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T09:28:00.766972+05:30",
+  "generated_at": "2026-12-11T09:30:35.142882+05:30",
   "language": "Malayalam",
   "drafts": [
     {
@@ -328,12 +328,9 @@
       {
         "brand": "Influencers of India",
         "url": "https://www.influencersinindia.com/",
-        "status": "read ok",
+        "status": "unreachable (URLError: <urlopen error [Errno 101] Network is unreachable>)",
         "changed": false,
-        "found": [
-          "product",
-          "ugc"
-        ],
+        "found": [],
         "blocked": [],
         "note": "public campaign pages, login to apply"
       },
@@ -374,16 +371,16 @@
         "date": "23 Nov 2026"
       },
       {
+        "title": "MARS Cosmetics Hosts Creator Partnership Discussion at Meta's Gurugram Office - Indian Retailer",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSEpPNFQzd1Nqc2oxTFM1d2ZHMmxTdVpDamozZU1nWGhWZTVIazdQVHZrTG9td0daamxjT3JNOFBiYU1qNHI3Q1ZPRVQ3Nkpaa2hVbDZPd1JhSlFJN241ZlJqaERrVjR2MGV2dl84LWNLU1hET2U2YXFBWktUVkRHaDJSNFpUeXl5LWRuTjhudklwcE9CRlpnVVNBcHp1YnZhOFFhUlE5TXQwOHZfY2hyVFdfRFA2WmlEX1RpVmRkcWlfOHQ4c1o0N0tSeHZzNzd1UlQw?oc=5",
+        "source": "Google News",
+        "date": "23 Nov 2026"
+      },
+      {
         "title": "From Brand Collaborations to Brand Ownership: India's Creator Economy - Youth Incorporated Magazine",
         "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBra25JVTJZLVVaX0lzTlpBcUFZaktQRmo2eWlzM2ZQYVBWLUtMeVNWaVFVVWEzZzVuLXo3b0dBT0lmcnluTGpOSlp5YUdhMXBMUVJFNGFkcEJYN2QxZ0drbGlfRlRFNHV2SGpOSlIycXctTjN2RXFaeg?oc=5",
         "source": "Google News",
         "date": "30 Oct 2026"
-      },
-      {
-        "title": "How brands are finding the right creator collaboration - Exchange4Media",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWDZqSENaa05FdUVvNU03azJCTF9vS0pRQzZtY25WZ3U4V0VIcXF3bEtzRFZRNDFfV1VMZUg1b0pQRmJ6WnNXTEJLUGFvT2taR1VheTdEb0dFeU1DNFpSaVM0dGJzRlEyU2x2YlJkajRFU1hSaHB2OVhuckpBcHNfUzJrRWE3Vlc1Z0JUbWpENk1HSV92bVA3Z0RQWEJ2WE9NV0RualRtMkpKUjVWNUtTa015Z3NOTTNL?oc=5",
-        "source": "Google News",
-        "date": "30 May 2026"
       },
       {
         "title": "Bringing brands and creators together to help you earn more - blog.google",
@@ -398,28 +395,28 @@
         "date": "08 Sep 2026"
       },
       {
+        "title": "MARS Cosmetics Collaborates with Meta to Spotlight the Future of Brand-Creator Partnerships - Passionate In Marketing",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSVYzWGRFN1BVbFI5ZHgyMFhhSGtFT05pVkx0UTlIckVnMHZSTmtUZ0Y3dnJtcTVBYzVIQlU4MHg3LWxCQnpzdk93WVY3VW9wQXl4Y0E1ZktlRkpVUDJhS0xKTVBFdmIxZTdzbTNEOVlFZTc2OTlGZ3pvT052QnVwOTFZZERnR1MxZDFWTC11WDcwcFJCWkNybTJTYmtVRm1OeDVKVGNOTHJrU3B4cUFvWFdJdmdCQ3kxTHZEcVRiVTJoTXl0bWdTTTNB?oc=5",
+        "source": "Google News",
+        "date": "23 Nov 2026"
+      },
+      {
         "title": "YouTube widens Creator Partnerships API for AI-led creator campaigns - Storyboard18",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcmN4UjN6amxYalNhU0hXeGcwLUFQbVd0bHVnaGlsb3gtdGl2dUhaZldGd0p4RVVKVEUyNWZpQzNWZVZuaVNqYmZ0dGRENlZHVmZvaF9NZmNrQ0ozN2ZBT0lDMEFvX2hKVUd5TVZQTDFPbGVoUFlydkdvQXI3dEhQRkVsQjltejNYcE4wLXFUTmRoUHdYeXdxZmNHWnpZejJlSlJjTTh0NTlCaEQ1VGlzV0l2N0VobHlkZnfSAb8BQVVfeXFMTUVoWlBJSVpTMkVKSDNLOC1vVnlJdjVhc0xFQVF6eXh3UUdHWExtUmZjS190RWlXU2RZR19NWXBib1J0MFlSREs0TzJmRF94V3FSSUJzWFlhTFlEU1lCVkE2OHk1MDdBUlMydEgyQ2xkY0NaV0lnT3hnVGZURjNuWjJiNV9LTXdGLU1BR19uY1pKMTZrMzZ4Vk1mbHBzQ3A2WmhSSG5ZWUM3M2lyMXFSc0U2eGpkSnFiSnhJR1VVdTA?oc=5",
         "source": "Google News",
         "date": "04 Sep 2026"
       },
       {
+        "title": "How To Make Money on Facebook: 8 Best Ways (2027) - Shopify",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JeWRvZGRJNC00WDVEMWg3QnZSanQzRk0yM21ERnI3SFVRUGhKbVVQOUZtb1I2LVNQQlBxdjFXVTRjM2hpRUJmcGgzUjRkNE03WHlFSms0c1ZXOE1ULWZyYnlFWFo?oc=5",
+        "source": "Google News",
+        "date": "18 Nov 2026"
+      },
+      {
         "title": "YouTube adds new creator tools with AI, affiliate and brand partnership features - Social Samosa",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHM4dFM2VUtsMzZ3Q0tPWC1MenptN0p5VWxSc3cybkpzbno2VGFvYmU2UEZ5WWh5ckFxZG9oZkp2VWc3NTkzS2M1Ym5lWUxRR2o4bnZoU1RTUHo1dUJWSHUzcEttYW12ZVI3ZU93Z2NGclFWeWtXZnB4S0ttWmtUOEhrWG1iUm5NMHFxU3hVZ2pDTFhsMnc1RVZiWXBnTWpBRUEwVmJQOXZuRTFVOFl6QdIBsAFBVV95cUxOVHM4dFM2VUtsMzZ3Q0tPWC1MenptN0p5VWxSc3cybkpzbno2VGFvYmU2UEZ5WWh5ckFxZG9oZkp2VWc3NTkzS2M1Ym5lWUxRR2o4bnZoU1RTUHo1dUJWSHUzcEttYW12ZVI3ZU93Z2NGclFWeWtXZnB4S0ttWmtUOEhrWG1iUm5NMHFxU3hVZ2pDTFhsMnc1RVZiWXBnTWpBRUEwVmJQOXZuRTFVOFl6QQ?oc=5",
         "source": "Google News",
         "date": "24 Sep 2026"
-      },
-      {
-        "title": "Flipkart and Meta Launch Affiliate Partnership to Scale Creator Commerce in India - Branding in Asia",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2JtN1dtTGNKa0NFZlEtTFJZWGQ3dlBMc2pkUkw3cGNUR0FwSEtLaUp6enc5SzJPNFVaWUt5aGg2WTBhb0NDNkhndVozdVdTandzOVVxSkVrTkUwRjJObUg0a2FVMXhYN21JNmV0SFc2blBLWjZGMEJCbkx0WFJINzZCVVh2NFIzcm0tbVd4T0V5WHRnWmJSeWNCdC1JdXcyS3k3RTJNeHFGMk5vZnJ0NDc2WQ?oc=5",
-        "source": "Google News",
-        "date": "09 Jun 2026"
-      },
-      {
-        "title": "From Collab to Contract: The New Rules of Creator-Brand Deals in India - Agency Reporter",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RTnZDX2ZRYXFZMVkzMDZqMHUwNEpaQmlaSE1hVDlISktUOUZ5NV9RTHFxYWNpQVJhZnE5SWFsSGNhOWV1TzRTTFUxY2g3ck1nSkJOTTlEeHEtMkxaaW5td0ZSSjQ2cV9MT0JoM0NyOFc?oc=5",
-        "source": "Google News",
-        "date": "01 Jul 2026"
       },
       {
         "title": "Building brand equity or renting attention? Marketers rethink influencer collaborations as creator-affiliate.. - ET BrandEquity",
@@ -445,7 +442,7 @@
     {
       "name": "Google News (niches)",
       "ok": true,
-      "detail": "915 items"
+      "detail": "914 items"
     },
     {
       "name": "Hacker News",
@@ -455,7 +452,7 @@
     {
       "name": "Google News (collabs)",
       "ok": true,
-      "detail": "119 items"
+      "detail": "118 items"
     }
   ],
   "log": [
@@ -471,9 +468,9 @@
     "news ok 'work from home jobs India' -> 100",
     "news ok 'remote sales jobs India hiring' -> 78",
     "news ok 'micro saas acquisition' -> 57",
-    "news ok 'indie hacker app sale' -> 5",
+    "news ok 'indie hacker app sale' -> 4",
     "news ok 'app security scanner' -> 100",
-    "news ok 'brand collaboration creators India apply' -> 77",
+    "news ok 'brand collaboration creators India apply' -> 76",
     "news ok 'influencer barter collaboration India' -> 32",
     "news ok 'UGC creator casting call India' -> 10",
     "plants: 2 trend matches",
@@ -485,8 +482,8 @@
     "cyravo: 2 trend matches",
     "card ok cyravo.png",
     "collab render CollabForms by Collancer -> rendered",
-    "collab ok CollabForms by Collancer (7321 chars, changed=True)",
-    "collab ok Influencers of India (3476 chars, changed=False)",
+    "collab ok CollabForms by Collancer (7266 chars, changed=True)",
+    "collab FAIL Influencers of India (URLError: <urlopen error [Errno 101] Network is unreachable>)",
     "collab ok The Influencer Program casting calls (32452 chars, changed=False)",
     "collab offers: 0 parsed, 0 pass the follower filter"
   ]
