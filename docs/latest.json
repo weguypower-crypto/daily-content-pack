@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T09:30:35.142882+05:30",
+  "generated_at": "2026-12-11T09:33:45.894015+05:30",
   "language": "Malayalam",
   "drafts": [
     {
@@ -328,9 +328,12 @@
       {
         "brand": "Influencers of India",
         "url": "https://www.influencersinindia.com/",
-        "status": "unreachable (URLError: <urlopen error [Errno 101] Network is unreachable>)",
+        "status": "read ok",
         "changed": false,
-        "found": [],
+        "found": [
+          "product",
+          "ugc"
+        ],
         "blocked": [],
         "note": "public campaign pages, login to apply"
       },
@@ -371,12 +374,6 @@
         "date": "23 Nov 2026"
       },
       {
-        "title": "MARS Cosmetics Hosts Creator Partnership Discussion at Meta's Gurugram Office - Indian Retailer",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSEpPNFQzd1Nqc2oxTFM1d2ZHMmxTdVpDamozZU1nWGhWZTVIazdQVHZrTG9td0daamxjT3JNOFBiYU1qNHI3Q1ZPRVQ3Nkpaa2hVbDZPd1JhSlFJN241ZlJqaERrVjR2MGV2dl84LWNLU1hET2U2YXFBWktUVkRHaDJSNFpUeXl5LWRuTjhudklwcE9CRlpnVVNBcHp1YnZhOFFhUlE5TXQwOHZfY2hyVFdfRFA2WmlEX1RpVmRkcWlfOHQ4c1o0N0tSeHZzNzd1UlQw?oc=5",
-        "source": "Google News",
-        "date": "23 Nov 2026"
-      },
-      {
         "title": "From Brand Collaborations to Brand Ownership: India's Creator Economy - Youth Incorporated Magazine",
         "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBra25JVTJZLVVaX0lzTlpBcUFZaktQRmo2eWlzM2ZQYVBWLUtMeVNWaVFVVWEzZzVuLXo3b0dBT0lmcnluTGpOSlp5YUdhMXBMUVJFNGFkcEJYN2QxZ0drbGlfRlRFNHV2SGpOSlIycXctTjN2RXFaeg?oc=5",
         "source": "Google News",
@@ -395,22 +392,10 @@
         "date": "08 Sep 2026"
       },
       {
-        "title": "MARS Cosmetics Collaborates with Meta to Spotlight the Future of Brand-Creator Partnerships - Passionate In Marketing",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSVYzWGRFN1BVbFI5ZHgyMFhhSGtFT05pVkx0UTlIckVnMHZSTmtUZ0Y3dnJtcTVBYzVIQlU4MHg3LWxCQnpzdk93WVY3VW9wQXl4Y0E1ZktlRkpVUDJhS0xKTVBFdmIxZTdzbTNEOVlFZTc2OTlGZ3pvT052QnVwOTFZZERnR1MxZDFWTC11WDcwcFJCWkNybTJTYmtVRm1OeDVKVGNOTHJrU3B4cUFvWFdJdmdCQ3kxTHZEcVRiVTJoTXl0bWdTTTNB?oc=5",
-        "source": "Google News",
-        "date": "23 Nov 2026"
-      },
-      {
         "title": "YouTube widens Creator Partnerships API for AI-led creator campaigns - Storyboard18",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcmN4UjN6amxYalNhU0hXeGcwLUFQbVd0bHVnaGlsb3gtdGl2dUhaZldGd0p4RVVKVEUyNWZpQzNWZVZuaVNqYmZ0dGRENlZHVmZvaF9NZmNrQ0ozN2ZBT0lDMEFvX2hKVUd5TVZQTDFPbGVoUFlydkdvQXI3dEhQRkVsQjltejNYcE4wLXFUTmRoUHdYeXdxZmNHWnpZejJlSlJjTTh0NTlCaEQ1VGlzV0l2N0VobHlkZnfSAb8BQVVfeXFMTUVoWlBJSVpTMkVKSDNLOC1vVnlJdjVhc0xFQVF6eXh3UUdHWExtUmZjS190RWlXU2RZR19NWXBib1J0MFlSREs0TzJmRF94V3FSSUJzWFlhTFlEU1lCVkE2OHk1MDdBUlMydEgyQ2xkY0NaV0lnT3hnVGZURjNuWjJiNV9LTXdGLU1BR19uY1pKMTZrMzZ4Vk1mbHBzQ3A2WmhSSG5ZWUM3M2lyMXFSc0U2eGpkSnFiSnhJR1VVdTA?oc=5",
         "source": "Google News",
         "date": "04 Sep 2026"
-      },
-      {
-        "title": "How To Make Money on Facebook: 8 Best Ways (2027) - Shopify",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JeWRvZGRJNC00WDVEMWg3QnZSanQzRk0yM21ERnI3SFVRUGhKbVVQOUZtb1I2LVNQQlBxdjFXVTRjM2hpRUJmcGgzUjRkNE03WHlFSms0c1ZXOE1ULWZyYnlFWFo?oc=5",
-        "source": "Google News",
-        "date": "18 Nov 2026"
       },
       {
         "title": "YouTube adds new creator tools with AI, affiliate and brand partnership features - Social Samosa",
@@ -419,10 +404,28 @@
         "date": "24 Sep 2026"
       },
       {
+        "title": "How To Make Money on Facebook: 8 Best Ways (2027) - Shopify",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JeWRvZGRJNC00WDVEMWg3QnZSanQzRk0yM21ERnI3SFVRUGhKbVVQOUZtb1I2LVNQQlBxdjFXVTRjM2hpRUJmcGgzUjRkNE03WHlFSms0c1ZXOE1ULWZyYnlFWFo?oc=5",
+        "source": "Google News",
+        "date": "18 Nov 2026"
+      },
+      {
         "title": "Building brand equity or renting attention? Marketers rethink influencer collaborations as creator-affiliate.. - ET BrandEquity",
         "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQdDBZRFgwVFREaVIzUXQzMHFxVWw2VDB5OFBpV2o5NVN3NVZ4TEh4ZEhmTEp4ZTd2bDZsWXhOVVRkN2xfcXgxaVBMVlc0ZWUwMzZDUlFOMHZQZW5UelZwU0M1SVBORmtPOEFURW5OdGRJeWZubGVXY0FvZGNVYW5UejNvYzRLNVpfVEhlRllOVHI4bGc4M3MtWk9XRnJ3cHR3WTk4bHhxODhLRW1pSElTbFJhSnQ4ZkVOUkNBTm9fMTQxSHhNRHZEZDVmNzYzUEZZMTh1UDhOaTBWT0hoRkNZU0dxQmtvUHR1QXNiLWFHdGZ2Tm1xampWRkJ3XzcxaVRYcmZlTWZRS1pBa2t4RlViUkh6bVZRSFJ6TWdLSTY0SkNuSnljRFN6SXln0gGvAkFVX3lxTFB3Q3NkUF8zMkJDTk9aLWFzX3BGRGdQMXJtMC1Pd2plZVVHNEt5dWZVWGl2TUo3MzRHRjRPbzZoV1JZcVVrLXhNdTlVVVM2dGVLRDlucE5PUDVubWVRWU9uQ3NidUJISWlfVG8tSjhhb2pPeFVFaEp2OVp6aFUzdnBNTHNEMnh2bWhwS2V2MS1kclZpYUxxTkVMNlc3UGtLVzZtN0Y5cE1UejJGTGUtWHJGMVFPZ2h6bDdjLU45dXBCWEpHcUxqYl9KcnJOdk9UelBhRm9vSEllZldCNk5MS2ZsMFFTN0xpUTU3ejJVdWtmOEFyTGF6ZzN0ajRQT3RPT0w1OFhaaklGWXdkQmZGcGlnUFFOOWswSy1aX0puOU9ySHc2RW5LcExQSUVTUEY4dw?oc=5",
         "source": "Google News",
         "date": "31 Jul 2026"
+      },
+      {
+        "title": "From Collab to Contract: The New Rules of Creator-Brand Deals in India - Agency Reporter",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RTnZDX2ZRYXFZMVkzMDZqMHUwNEpaQmlaSE1hVDlISktUOUZ5NV9RTHFxYWNpQVJhZnE5SWFsSGNhOWV1TzRTTFUxY2g3ck1nSkJOTTlEeHEtMkxaaW5td0ZSSjQ2cV9MT0JoM0NyOFc?oc=5",
+        "source": "Google News",
+        "date": "01 Jul 2026"
+      },
+      {
+        "title": "What is the Amazon Influencer Program? Your questions answered. - About Amazon",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRDBGQVotZWZUY3RxWXZJLTVpYjQtVW5WRWpfSlJSNEdQbWFIZGt2OWx2bC1jelhLblhuT1RoLV9EN3laeDllaGNMTVV6d0lhTXdCWnlBOWJKR3BpNDRud1k0NlhCSUljcE1uN2F4aGJVUTRacVkzS1BkdF9ZLVlDNw?oc=5",
+        "source": "Google News",
+        "date": "16 Sep 2026"
       }
     ],
     "rules": [
@@ -431,7 +434,218 @@
       "product or money from the brand, not a reimbursement where he buys first",
       "Kerala address accepted"
     ],
-    "offers": []
+    "offers": [
+      {
+        "brand": "Moody Skincare",
+        "title": "Moody Skincare Official Barter Collaboration",
+        "kind": "Barter",
+        "pays": "",
+        "follower_rule": "No followers criteria · Pro early access (paid tier)",
+        "no_minimum": true,
+        "pro_only": true,
+        "line": "Moody Skincare Official Barter Collaboration",
+        "source": "CollabForms by Collancer",
+        "url": "https://www.collabformsbycollancer.online/",
+        "key": "c22bca0b9b28",
+        "new": true
+      },
+      {
+        "brand": "Loreal Paris",
+        "title": "L'ORÈAL PARIS Barter Collaboration",
+        "kind": "Barter",
+        "pays": "",
+        "follower_rule": "No Followers Criteria · Pro early access (paid tier)",
+        "no_minimum": true,
+        "pro_only": true,
+        "line": "L'ORÈAL PARIS Barter Collaboration",
+        "source": "CollabForms by Collancer",
+        "url": "https://www.collabformsbycollancer.online/",
+        "key": "19fc04fed41f",
+        "new": true
+      },
+      {
+        "brand": "Plix",
+        "title": "Plix Pumpkin PR Official Form",
+        "kind": "Barter",
+        "pays": "",
+        "follower_rule": "No followers criteria",
+        "no_minimum": true,
+        "pro_only": false,
+        "line": "Plix Pumpkin PR Official Form",
+        "source": "CollabForms by Collancer",
+        "url": "https://www.collabformsbycollancer.online/",
+        "key": "e667ed1202fa",
+        "new": true
+      },
+      {
+        "brand": "Auric",
+        "title": "Auric Barter Collaboration",
+        "kind": "Barter",
+        "pays": "",
+        "follower_rule": "No followers criteria",
+        "no_minimum": true,
+        "pro_only": false,
+        "line": "Auric Barter Collaboration",
+        "source": "CollabForms by Collancer",
+        "url": "https://www.collabformsbycollancer.online/",
+        "key": "158694b7c6a8",
+        "new": true
+      },
+      {
+        "brand": "d'Alba",
+        "title": "d'Alba India Official Barter Collaboration",
+        "kind": "Barter",
+        "pays": "",
+        "follower_rule": "No followers criteria",
+        "no_minimum": true,
+        "pro_only": false,
+        "line": "d'Alba India Official Barter Collaboration",
+        "source": "CollabForms by Collancer",
+        "url": "https://www.collabformsbycollancer.online/",
+        "key": "06a2c01f1a24",
+        "new": true
+      },
+      {
+        "brand": "Joyun",
+        "title": "Joyun Viral PR Package (official)",
+        "kind": "Barter",
+        "pays": "",
+        "follower_rule": "No followers criteria",
+        "no_minimum": true,
+        "pro_only": false,
+        "line": "Joyun Viral PR Package (official)",
+        "source": "CollabForms by Collancer",
+        "url": "https://www.collabformsbycollancer.online/",
+        "key": "e6826bae296c",
+        "new": true
+      },
+      {
+        "brand": "Rominus pizza",
+        "title": "Rominus pizza paid Collaboration",
+        "kind": "Paid",
+        "pays": "₹1500 ( ₹1000 Food coupon + ₹500 Payout )",
+        "follower_rule": "No followers criteria",
+        "no_minimum": true,
+        "pro_only": false,
+        "line": "Rominus pizza paid Collaboration",
+        "source": "CollabForms by Collancer",
+        "url": "https://www.collabformsbycollancer.online/",
+        "key": "f94123966b11",
+        "new": true
+      },
+      {
+        "brand": "Cadbury",
+        "title": "Cadbury Hot chocolate paid Collaboration",
+        "kind": "Paid",
+        "pays": "₹3500",
+        "follower_rule": "No Followers Criteria",
+        "no_minimum": true,
+        "pro_only": false,
+        "line": "Cadbury Hot chocolate paid Collaboration",
+        "source": "CollabForms by Collancer",
+        "url": "https://www.collabformsbycollancer.online/",
+        "key": "7c79ab5d1231",
+        "new": true
+      },
+      {
+        "brand": "Crush Cosmetics",
+        "title": "Crush cosmetics barter Campaign",
+        "kind": "Barter",
+        "pays": "",
+        "follower_rule": "No followers criteria",
+        "no_minimum": true,
+        "pro_only": false,
+        "line": "Crush cosmetics barter Campaign",
+        "source": "CollabForms by Collancer",
+        "url": "https://www.collabformsbycollancer.online/",
+        "key": "e11c6f43bc0d",
+        "new": true
+      },
+      {
+        "brand": "SONY",
+        "title": "Sony DJ party Paid collaboration",
+        "kind": "Paid",
+        "pays": "₹2000",
+        "follower_rule": "No Followers Criteria",
+        "no_minimum": true,
+        "pro_only": false,
+        "line": "Sony DJ party Paid collaboration",
+        "source": "CollabForms by Collancer",
+        "url": "https://www.collabformsbycollancer.online/",
+        "key": "5843c23d7079",
+        "new": true
+      },
+      {
+        "brand": "masaami",
+        "title": "MASAAMI Barter collaboration",
+        "kind": "Barter",
+        "pays": "",
+        "follower_rule": "No followers criteria",
+        "no_minimum": true,
+        "pro_only": false,
+        "line": "MASAAMI Barter collaboration",
+        "source": "CollabForms by Collancer",
+        "url": "https://www.collabformsbycollancer.online/",
+        "key": "53db72a1f5f7",
+        "new": true
+      },
+      {
+        "brand": "Plum Goodness",
+        "title": "Plum Goodness Paid Collaboration",
+        "kind": "Paid",
+        "pays": "Upto ₹5000",
+        "follower_rule": "No Followers Criteria",
+        "no_minimum": true,
+        "pro_only": false,
+        "line": "Plum Goodness Paid Collaboration",
+        "source": "CollabForms by Collancer",
+        "url": "https://www.collabformsbycollancer.online/",
+        "key": "8a9eb4a3fd48",
+        "new": true
+      },
+      {
+        "brand": "Lorealistar",
+        "title": "Lorealistar Creator Program",
+        "kind": "Barter",
+        "pays": "",
+        "follower_rule": "No followers criteria",
+        "no_minimum": true,
+        "pro_only": false,
+        "line": "Lorealistar Creator Program",
+        "source": "CollabForms by Collancer",
+        "url": "https://www.collabformsbycollancer.online/",
+        "key": "4e40e10653ae",
+        "new": true
+      },
+      {
+        "brand": "Alite Skincare",
+        "title": "Alite Skincare Barter Campaign",
+        "kind": "Barter",
+        "pays": "₹1000",
+        "follower_rule": "No followers criteria",
+        "no_minimum": true,
+        "pro_only": false,
+        "line": "Alite Skincare Barter Campaign",
+        "source": "CollabForms by Collancer",
+        "url": "https://www.collabformsbycollancer.online/",
+        "key": "1c73ed650bf1",
+        "new": true
+      },
+      {
+        "brand": "BIODERMA",
+        "title": "Bioderma Premium PR Package Barter Collab",
+        "kind": "Barter",
+        "pays": "",
+        "follower_rule": "No followers Criteria But (Average views 9k-10k+ Required)",
+        "no_minimum": true,
+        "pro_only": false,
+        "line": "Bioderma Premium PR Package Barter Collab",
+        "source": "CollabForms by Collancer",
+        "url": "https://www.collabformsbycollancer.online/",
+        "key": "9fc1cead5e3b",
+        "new": true
+      }
+    ]
   },
   "sources": [
     {
@@ -452,7 +666,7 @@
     {
       "name": "Google News (collabs)",
       "ok": true,
-      "detail": "118 items"
+      "detail": "119 items"
     }
   ],
   "log": [
@@ -467,10 +681,10 @@
     "news ok 'RTO services online Kerala' -> 56",
     "news ok 'work from home jobs India' -> 100",
     "news ok 'remote sales jobs India hiring' -> 78",
-    "news ok 'micro saas acquisition' -> 57",
-    "news ok 'indie hacker app sale' -> 4",
+    "news ok 'micro saas acquisition' -> 56",
+    "news ok 'indie hacker app sale' -> 5",
     "news ok 'app security scanner' -> 100",
-    "news ok 'brand collaboration creators India apply' -> 76",
+    "news ok 'brand collaboration creators India apply' -> 77",
     "news ok 'influencer barter collaboration India' -> 32",
     "news ok 'UGC creator casting call India' -> 10",
     "plants: 2 trend matches",
@@ -482,9 +696,9 @@
     "cyravo: 2 trend matches",
     "card ok cyravo.png",
     "collab render CollabForms by Collancer -> rendered",
-    "collab ok CollabForms by Collancer (7266 chars, changed=True)",
-    "collab FAIL Influencers of India (URLError: <urlopen error [Errno 101] Network is unreachable>)",
+    "collab ok CollabForms by Collancer (7270 chars, changed=True)",
+    "collab ok Influencers of India (3476 chars, changed=False)",
     "collab ok The Influencer Program casting calls (32452 chars, changed=False)",
-    "collab offers: 0 parsed, 0 pass the follower filter"
+    "collab offers: 28 parsed, 15 pass the follower filter"
   ]
 }
