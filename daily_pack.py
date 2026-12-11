@@ -761,18 +761,19 @@ def render_page(url: str):
                 page.goto(url, wait_until="domcontentloaded", timeout=45000)
                 try:
                     page.wait_for_function(
-                        "() => document.body && /collaboration|official form|casting/i.test(document.body.innerText)",
-                        timeout=40000,
+                        "() => /no followers?\\s*criteria|minimum\\s*[\\d.,]+\\s*k?\\s*followers?/i"
+                        ".test(document.body ? document.body.innerText : '')",
+                        timeout=60000,
                     )
                 except Exception:  # noqa: BLE001
                     last = "cards did not appear"
-                for _ in range(4):
-                    page.mouse.wheel(0, 1800)
-                    page.wait_for_timeout(700)
-                page.wait_for_timeout(1500)
+                for _ in range(6):
+                    page.mouse.wheel(0, 1600)
+                    page.wait_for_timeout(800)
+                page.wait_for_timeout(2000)
                 text = page.inner_text("body")
                 browser.close()
-            if text and re.search(r"collaboration|official form|casting", text, re.I):
+            if text and re.search(r"no followers?\s*criteria|minimum\s*[\d.,]+\s*k?\s*followers?", text, re.I):
                 return text, "rendered"
             last = last if last != "unknown" else "rendered but no cards"
         except Exception as exc:  # noqa: BLE001
@@ -881,7 +882,10 @@ def scan_collabs(today: datetime, news_items: list[dict]) -> dict:
         found = [w for w in cfg["keep_words"] if w in lowered]
         blocked = [w for w in cfg["exclude_words"] if w in lowered]
         if src.get("kind") == "cards":
-            for offer in parse_offers(text):
+            parsed_here = parse_offers(text)
+            if not parsed_here:
+                (STATE / "collab-render-debug.txt").write_text(text[:20000], encoding="utf-8")
+            for offer in parsed_here:
                 offer["source"] = src["brand"]
                 offer["url"] = src["url"]
                 all_offers.append(offer)
