@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T09:02:40.108842+05:30",
+  "generated_at": "2026-12-11T09:06:41.658363+05:30",
   "language": "Malayalam",
   "drafts": [
     {
@@ -444,7 +444,7 @@
     {
       "name": "Google News (niches)",
       "ok": true,
-      "detail": "915 items"
+      "detail": "830 items"
     },
     {
       "name": "Hacker News",
@@ -462,14 +462,14 @@
     "hackernews ok -> 15",
     "news ok 'indoor plants India' -> 100",
     "news ok 'houseplants trending' -> 100",
-    "news ok 'gardening Kerala' -> 87",
-    "news ok 'rare plants India nursery' -> 76",
+    "news FAIL 'gardening Kerala' (HTTP 429)",
+    "news ok 'rare plants India nursery' -> 77",
     "news ok 'Kerala startup app launch' -> 78",
     "news ok 'small business website India' -> 78",
     "news ok 'RTO services online Kerala' -> 57",
     "news ok 'work from home jobs India' -> 100",
     "news ok 'remote sales jobs India hiring' -> 78",
-    "news ok 'micro saas acquisition' -> 56",
+    "news ok 'micro saas acquisition' -> 57",
     "news ok 'indie hacker app sale' -> 5",
     "news ok 'app security scanner' -> 100",
     "news ok 'brand collaboration creators India apply' -> 77",
