@@ -5,6 +5,12 @@ on:
     # 00:15 UTC = 05:45 IST, every day
     - cron: "15 0 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    # a normal commit runs the pack once; the pack's own docs commit does not loop
+    paths-ignore:
+      - "docs/**"
+      - "README.md"
 
 permissions:
   contents: write
