@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T09:06:41.658363+05:30",
+  "generated_at": "2026-12-11T09:23:26.768306+05:30",
   "language": "Malayalam",
   "drafts": [
     {
@@ -433,7 +433,8 @@
       "no joining fee and no paid listing",
       "product or money from the brand, not a reimbursement where he buys first",
       "Kerala address accepted"
-    ]
+    ],
+    "offers": []
   },
   "sources": [
     {
@@ -444,7 +445,7 @@
     {
       "name": "Google News (niches)",
       "ok": true,
-      "detail": "830 items"
+      "detail": "914 items"
     },
     {
       "name": "Hacker News",
@@ -462,14 +463,14 @@
     "hackernews ok -> 15",
     "news ok 'indoor plants India' -> 100",
     "news ok 'houseplants trending' -> 100",
-    "news FAIL 'gardening Kerala' (HTTP 429)",
-    "news ok 'rare plants India nursery' -> 77",
+    "news ok 'gardening Kerala' -> 87",
+    "news ok 'rare plants India nursery' -> 76",
     "news ok 'Kerala startup app launch' -> 78",
     "news ok 'small business website India' -> 78",
-    "news ok 'RTO services online Kerala' -> 57",
+    "news ok 'RTO services online Kerala' -> 56",
     "news ok 'work from home jobs India' -> 100",
     "news ok 'remote sales jobs India hiring' -> 78",
-    "news ok 'micro saas acquisition' -> 57",
+    "news ok 'micro saas acquisition' -> 56",
     "news ok 'indie hacker app sale' -> 5",
     "news ok 'app security scanner' -> 100",
     "news ok 'brand collaboration creators India apply' -> 77",
@@ -483,8 +484,10 @@
     "card ok hiring.png",
     "cyravo: 2 trend matches",
     "card ok cyravo.png",
+    "collab render CollabForms by Collancer -> playwright missing (ModuleNotFoundError)",
     "collab ok CollabForms by Collancer (5505 chars, changed=False)",
     "collab ok Influencers of India (3476 chars, changed=False)",
-    "collab ok The Influencer Program casting calls (32452 chars, changed=False)"
+    "collab ok The Influencer Program casting calls (32452 chars, changed=False)",
+    "collab offers: 0 parsed, 0 pass the follower filter"
   ]
 }
