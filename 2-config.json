@@ -1,0 +1,126 @@
+{
+  "brand": {
+    "name": "Abhijith",
+    "whatsapp_display": "+91 8848564359",
+    "whatsapp_link": "https://wa.me/918848564359",
+    "whatsapp_catalogue": "https://wa.me/c/918848564359",
+    "instagram": "@weguypower",
+    "telegram": "@weguypower",
+    "place": "Thiruvananthapuram, Kerala",
+    "delivery_note": "Courier all over India, prepaid"
+  },
+  "run": {
+    "timezone": "Asia/Kolkata",
+    "news_max_age_days": 12,
+    "archive_keep_days": 60
+  },
+  "plants": {
+    "label": "Ornamental plants",
+    "icon": "🌿",
+    "news_queries": [
+      "indoor plants India",
+      "houseplants trending",
+      "gardening Kerala",
+      "rare plants India nursery"
+    ],
+    "keywords": ["plant", "plants", "houseplant", "indoor", "garden", "gardening", "nursery", "anthurium", "aglaonema", "monstera", "bamboo", "succulent", "foliage", "greenery", "pot", "soil", "leaf"],
+    "catalogue": [
+      {"name": "Anthurium (red)", "price": "₹500", "note": "flowering, pot included"},
+      {"name": "Anthurium (large)", "price": "₹700", "note": "big plant, healthy leaves"},
+      {"name": "Silver Aglaonema", "price": "₹200", "note": "silver-green leaves"},
+      {"name": "Aglaonema", "price": "₹150", "note": "easy indoor plant"},
+      {"name": "Lucky Bamboo", "price": "₹50", "note": "small, water or soil"},
+      {"name": "Mixed cuttings", "price": "₹30", "note": "cuttings, ready to root"}
+    ],
+    "care_tips": [
+      "Water only when the top soil feels dry. In Kerala humidity that is often every 3 to 4 days, not daily.",
+      "Bright indirect light keeps Aglaonema and Anthurium leaves strong. Direct afternoon sun burns them.",
+      "Wipe the leaves with a damp cloth once a week. Dust blocks light and dulls the colour.",
+      "Repot when roots come out of the drainage hole, not on a fixed date."
+    ],
+    "hashtags": ["#PlantsForSale", "#KeralaPlants", "#IndoorPlants", "#HouseplantsIndia", "#Anthurium", "#Aglaonema", "#PlantLover", "#PlantsOfInstagram", "#Thiruvananthapuram", "#Trivandrum", "#Kerala", "#GreenHome", "#PlantNursery", "#GiftAPlant", "#UrbanJungle"],
+    "angles": ["price_list", "care_tip", "new_arrival", "combo_offer", "trend_jack", "myth_buster"]
+  },
+  "apps": {
+    "label": "Apps and website service",
+    "icon": "📱",
+    "news_queries": [
+      "Kerala startup app launch",
+      "small business website India",
+      "RTO services online Kerala"
+    ],
+    "keywords": ["app", "apps", "website", "startup", "saas", "software", "kerala startup", "rto", "online service", "digital", "automation", "ai tool"],
+    "products": [
+      {"name": "Plant store app", "price": "free to use", "note": "browse the plant catalogue and order on WhatsApp", "link": "https://market-taps.pages.dev"},
+      {"name": "RTO services app", "price": "free to try", "note": "licence, RC and permit steps in one place", "link": ""},
+      {"name": "Website and app build for small business", "price": "on request", "note": "catalogue, order form, WhatsApp orders", "link": ""}
+    ],
+    "hashtags": ["#KeralaStartup", "#SmallBusinessIndia", "#AppDevelopment", "#WebsiteDesign", "#DigitalKerala", "#BuildInPublic", "#MadeInIndia", "#StartupIndia", "#Thiruvananthapuram", "#BusinessAutomation"],
+    "angles": ["problem_solution", "feature_spot", "behind_build", "who_its_for"]
+  },
+  "hiring": {
+    "label": "Hiring",
+    "icon": "🧑‍💼",
+    "news_queries": ["work from home jobs India", "remote sales jobs India hiring"],
+    "keywords": ["hiring", "jobs", "job", "recruit", "work from home", "remote", "salary", "vacancy", "freshers", "interview"],
+    "roles": [
+      {"name": "Sales Consultant", "pay": "22% commission on plant and app sales", "where": "work from home, 4-day week"},
+      {"name": "Social Media Automation Expert and Manager", "pay": "performance based", "where": "work from home, needs a PC or laptop"},
+      {"name": "AI Tools Expert", "pay": "performance based", "where": "work from home"},
+      {"name": "Attendance Checking and Monitoring Executive", "pay": "performance based", "where": "work from home"},
+      {"name": "VC Fund Collection Executive", "pay": "2% of funds raised, commission only", "where": "work from home"}
+    ],
+    "hashtags": ["#Hiring", "#WorkFromHome", "#JobOpening", "#SalesJobs", "#KeralaJobs", "#RemoteJobs", "#FresherJobs", "#Commission", "#JobAlert", "#IndiaJobs"],
+    "angles": ["role_spotlight", "earnings_math", "who_we_want", "how_it_works"]
+  },
+  "cyravo": {
+    "label": "CYRAVO (app for sale)",
+    "icon": "🛡️",
+    "news_queries": ["micro saas acquisition", "indie hacker app sale", "app security scanner"],
+    "keywords": ["saas", "acquisition", "acquire", "indie", "security", "scanner", "vibe coding", "code review", "app sale", "startup for sale"],
+    "product": {
+      "name": "CYRAVO SecureBuild AI",
+      "price": "$4,999 negotiable",
+      "note": "AI app security scanner. Sale includes source, brand, design assets and one week handover.",
+      "link": "https://sideprojectors.com/project/99782/cyravo-securebuild-ai"
+    },
+    "hashtags": ["#SaaS", "#MicroSaaS", "#Acquisition", "#IndieHacker", "#BuildInPublic", "#AppSecurity", "#StartupForSale", "#Founder", "#SideProject", "#NoCode"],
+    "angles": ["what_it_does", "for_sale_pitch", "build_story"]
+  },
+  "collabs": {
+    "label": "Brand collabs, no follower criteria",
+    "icon": "🤝",
+    "news_queries": [
+      "brand collaboration creators India apply",
+      "influencer barter collaboration India",
+      "UGC creator casting call India"
+    ],
+    "sources": [
+      {"brand": "CollabForms by Collancer", "url": "https://www.collabformsbycollancer.online/", "kind": "board", "note": "free board, says no follower minimum; live listings need a free sign-in"},
+      {"brand": "Influencers of India", "url": "https://www.influencersinindia.com/", "kind": "board", "note": "public campaign pages, login to apply"},
+      {"brand": "The Influencer Program casting calls", "url": "https://theinfluencerprogram.com/casting-calls/", "kind": "board", "note": "public casting call list, login to apply"}
+    ],
+    "exclude_words": ["minimum followers", "min followers", "reimbursement", "joining fee", "registration fee", "paid listing"],
+    "keep_words": ["no follower", "any audience", "any size", "barter", "paid", "product", "apply", "casting", "ugc"],
+    "rules": [
+      "no follower minimum stated",
+      "no joining fee and no paid listing",
+      "product or money from the brand, not a reimbursement where he buys first",
+      "Kerala address accepted"
+    ]
+  },
+  "platforms": {
+    "facebook": {"limit": 1200, "hashtags": 5, "label": "Facebook post / Marketplace"},
+    "instagram": {"limit": 2000, "hashtags": 12, "label": "Instagram caption"},
+    "x": {"limit": 240, "hashtags": 2, "label": "X post"},
+    "telegram": {"limit": 700, "hashtags": 4, "label": "Telegram channel"},
+    "status": {"limit": 130, "hashtags": 0, "label": "WhatsApp status"}
+  },
+  "posting_slots": [
+    {"slot": "07:30-08:00 IST", "why": "morning scroll before work"},
+    {"slot": "12:30-13:30 IST", "why": "lunch break"},
+    {"slot": "19:30-21:00 IST", "why": "evening peak"},
+    {"slot": "21:30-22:30 IST", "why": "late scroll"}
+  ],
+  "language_rotation": ["English", "Hindi", "Malayalam"]
+}
