@@ -1,10 +1,10 @@
 # Kerala lead finder - 2026-12-12
 
-Run at 00:37 IST from OpenStreetMap (free, no API key).
+Run at 22:36 IST from OpenStreetMap (free, no API key).
 
-- Businesses with a published phone/email found: **241**
-- No website recorded at all: **146**
-- Website published but dead / parked / weak / social-only: **69**
+- Businesses with a published phone/email found: **235**
+- No website recorded at all: **142**
+- Website published but dead / parked / weak / social-only: **67**
 - Ranked leads in leads.csv: **40**
 
 Nothing was sent to any business. Phone numbers and emails are only what the business publishes in OpenStreetMap.
