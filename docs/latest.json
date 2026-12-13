@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T20:15:21.458415+05:30",
-  "language": "English",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T07:54:38.569017+05:30",
+  "language": "Hindi",
   "drafts": [
     {
       "niche": "plants",
       "label": "Ornamental plants",
-      "angle": "price_list",
-      "hook": "Anthurium (red) ₹500, Silver Aglaonema ₹200. Which one for your home?",
+      "angle": "care_tip",
+      "hook": "Stop watering your plants every day. Do this instead.",
       "hooks": [
         {
-          "text": "Anthurium (red) ₹500, Silver Aglaonema ₹200. Which one for your home?",
-          "score": 5
+          "text": "Stop watering your plants every day. Do this instead.",
+          "score": 2
         },
         {
-          "text": "Plants under ₹200 that still look expensive.",
-          "score": 4
+          "text": "One habit that keeps indoor plants alive through Kerala humidity.",
+          "score": 2
         },
         {
-          "text": "Today's plant price list, straight from the nursery shelf.",
+          "text": "Why your Anthurium leaves turn yellow.",
           "score": 2
         }
       ],
-      "title": "Anthurium (red) ₹500 | Thiruvananthapuram, Kerala | +91 8848564359",
+      "title": "Anthurium (large) ₹700 | Thiruvananthapuram, Kerala | +91 8848564359",
       "trend": {
         "title": "High-Drama Houseplants and Indoor Edibles Are About to Be Everywhere, According to This 2027 Plant Trend Report - Real Simple",
         "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OczN2WTNUc25uc3JaMHFNcnVla3N2eFhDeElQQk8xR2dyR3J1cTJPUDZRR1hfb2V5QnFma1hrVkdEN0ZKODF6LU9lMUJzRjNMbmF5djNaLUEwWFQxNWxZekZYNGE5X2xEeXlCbmRJb2dXOUh5TWtGc2x5di14Zw?oc=5",
@@ -31,44 +31,47 @@
       "platforms": {
         "facebook": {
           "label": "Facebook post / Marketplace",
-          "text": "Anthurium (red) ₹500, Silver Aglaonema ₹200. Which one for your home?\n\nAnthurium (red) ₹500 | Anthurium (large) ₹700 | Silver Aglaonema ₹200\n\nAnthurium (red): flowering, pot included.\n\nCourier all over India, prepaid.\n\nWhatsApp +91 8848564359 with your requirement (plant name + pincode).\n\n#PlantNursery #GiftAPlant #UrbanJungle #PlantsForSale #KeralaPlants"
+          "text": "Stop watering your plants every day. Do this instead.\n\nRepot when roots come out of the drainage hole, not on a fixed date.\n\nWant a plant that suits your room? Anthurium (large) is ₹700.\n\nWhatsApp +91 8848564359 with your requirement (send a photo of your plant).\n\n#GiftAPlant #UrbanJungle #PlantsForSale #KeralaPlants #IndoorPlants"
         },
         "instagram": {
           "label": "Instagram caption",
-          "text": "Anthurium (red) ₹500, Silver Aglaonema ₹200. Which one for your home?\n\nAnthurium (red) ₹500 | Anthurium (large) ₹700 | Silver Aglaonema ₹200\n\nAnthurium (red): flowering, pot included.\n\nCourier all over India, prepaid.\n\nWhatsApp +91 8848564359 with your requirement (plant name + pincode).\n\n#PlantNursery #GiftAPlant #UrbanJungle #PlantsForSale #KeralaPlants #IndoorPlants #HouseplantsIndia #Anthurium #Aglaonema #PlantLover #PlantsOfInstagram #Thiruvananthapuram"
+          "text": "Stop watering your plants every day. Do this instead.\n\nRepot when roots come out of the drainage hole, not on a fixed date.\n\nWant a plant that suits your room? Anthurium (large) is ₹700.\n\nWhatsApp +91 8848564359 with your requirement (send a photo of your plant).\n\n#GiftAPlant #UrbanJungle #PlantsForSale #KeralaPlants #IndoorPlants #HouseplantsIndia #Anthurium #Aglaonema #PlantLover #PlantsOfInstagram #Thiruvananthapuram #Trivandrum"
         },
         "x": {
           "label": "X post",
-          "text": "Anthurium (red) ₹500, Silver Aglaonema ₹200. Which one for your home?\nWhatsApp +91 8848564359\n#PlantNursery #GiftAPlant"
+          "text": "Stop watering your plants every day. Do this instead.\nWhatsApp +91 8848564359\n#GiftAPlant #UrbanJungle"
         },
         "telegram": {
           "label": "Telegram channel",
-          "text": "Anthurium (red) ₹500, Silver Aglaonema ₹200. Which one for your home?\n\nAnthurium (red) ₹500 | Anthurium (large) ₹700 | Silver Aglaonema ₹200\n\nAnthurium (red): flowering, pot included.\n\nWhatsApp +91 8848564359 with your requirement (plant name + pincode).\n\n#PlantNursery #GiftAPlant #UrbanJungle #PlantsForSale"
+          "text": "Stop watering your plants every day. Do this instead.\n\nRepot when roots come out of the drainage hole, not on a fixed date.\n\nWant a plant that suits your room? Anthurium (large) is ₹700.\n\nWhatsApp +91 8848564359 with your requirement (send a photo of your plant).\n\n#GiftAPlant #UrbanJungle #PlantsForSale #KeralaPlants"
         },
         "status": {
           "label": "WhatsApp status",
-          "text": "Anthurium (red) ₹500, Silver Aglaonema ₹200. Which one for your home?"
+          "text": "Stop watering your plants every day. Do this instead."
         }
       },
-      "extra": null,
+      "extra": {
+        "label": "Hindi version (plant listing rotation)",
+        "text": "आज का रेट 📋\nAnthurium (red) ₹500\nAnthurium (large) ₹700\nSilver Aglaonema ₹200\n\n🚚 पूरे भारत में कूरियर\n📱 WhatsApp +91 8848564359 — पौधे का नाम और पिनकोड भेजें।"
+      },
       "reel": [
         {
           "time": "0-3s",
           "shot": "Face to camera or product in hand, tight crop",
-          "onscreen": "Anthurium (red) ₹500, Silver Aglaonema ₹200. Which one for your home?",
-          "voice": "Anthurium (red) ₹500, Silver Aglaonema ₹200. Which one for your home?"
+          "onscreen": "Stop watering your plants every day. Do this instead.",
+          "voice": "Stop watering your plants every day. Do this instead."
         },
         {
           "time": "3-8s",
           "shot": "Cut to product close-up, slow push in",
-          "onscreen": "Anthurium (red) at ₹500",
-          "voice": "Anthurium (red) at ₹500"
+          "onscreen": "Anthurium (large) at ₹700",
+          "voice": "Anthurium (large) at ₹700"
         },
         {
           "time": "8-15s",
           "shot": "Cut to wider shot, hand demonstrating",
-          "onscreen": "Flowering, pot included",
-          "voice": "Flowering, pot included"
+          "onscreen": "Big plant, healthy leaves",
+          "voice": "Big plant, healthy leaves"
         },
         {
           "time": "15-20s",
@@ -81,48 +84,48 @@
     {
       "niche": "apps",
       "label": "Apps and website service",
-      "angle": "behind_build",
-      "hook": "This app was built without a laptop, on a phone, in free tools.",
+      "angle": "who_its_for",
+      "hook": "If you sell plants, tuition, food or clothes from your phone, this is for you.",
       "hooks": [
         {
-          "text": "This app was built without a laptop, on a phone, in free tools.",
+          "text": "If you sell plants, tuition, food or clothes from your phone, this is for you.",
           "score": 2
         },
         {
-          "text": "What it takes to ship a small app in Kerala with zero budget.",
+          "text": "Three kinds of business that need a website today, not next month.",
           "score": 2
         },
         {
-          "text": "One more feature shipped today. Here is what changed.",
+          "text": "RTO services app is for shops that take orders on WhatsApp.",
           "score": 2
         }
       ],
-      "title": "Plant store app | Thiruvananthapuram, Kerala",
+      "title": "RTO services app | Thiruvananthapuram, Kerala",
       "trend": {
-        "title": "What Actually Happened in The Micro-SaaS World in 2026? | by Pallavi Pant | Dec, 2026 - Startup Stash",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYkdRUDJMSDVSemZsWVZmTmhLcm9BUnJJc2RFTDZvbkNkU1VpZ05wTzNCOFJHTWpEU0hzWEJlLUw0VnBWazRIbDdDbFBfMlRxLUZwdmlIQ2FmY0VPS1VqZm9Sd01Ma2ZPYkJMdUFkZVh3cEVqTjRTTDFXSmJnSmhWLWJjV0Y4aWkxcnQ1clQ3dE9pZFY1RmVwUE5RREZNUQ?oc=5",
+        "title": "BEWARE!!! Don’t Make These Micro-SaaS Mistakes If You’re Building in 2027 | by Pallavi Pant | Dec, 2026 - Startup Stash",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdmhZOFM1UThjeDFLaFlXN3ozVEZRZlEyVldWLW1CVWN3QkkxNVFaRXRyY3JndXQwZHIxaWFoVTVpQW1LLWwyMVgwNXJwVnlIT09SVE5wVmZtSk1RcmtRa1ZRdXhkMHZPcF9GX3hqYXJjVVRPSEFjdTI1OVl6X2FQdXQ2c0VpRERwSUhtQzdJTU1abDQyYVdqTDN6eFFTSE1BTmdlU1Z2UmV0cm9fWE9ESmN3?oc=5",
         "source": "Google News"
       },
       "platforms": {
         "facebook": {
           "label": "Facebook post / Marketplace",
-          "text": "This app was built without a laptop, on a phone, in free tools.\n\nPlant store app - browse the plant catalogue and order on WhatsApp.\n\nFree tools only: no paid API, no subscription.\n\nWhatsApp +91 8848564359 with your requirement (want the same for your business).\n\n#AppDevelopment #WebsiteDesign #DigitalKerala #BuildInPublic #MadeInIndia"
+          "text": "If you sell plants, tuition, food or clothes from your phone, this is for you.\n\nRTO services app - licence, RC and permit steps in one place.\n\nYou get the catalogue, the order form and the WhatsApp button.\n\nWhatsApp +91 8848564359 with your requirement (your business type).\n\n#WebsiteDesign #DigitalKerala #BuildInPublic #MadeInIndia #StartupIndia"
         },
         "instagram": {
           "label": "Instagram caption",
-          "text": "This app was built without a laptop, on a phone, in free tools.\n\nPlant store app - browse the plant catalogue and order on WhatsApp.\n\nFree tools only: no paid API, no subscription.\n\nWhatsApp +91 8848564359 with your requirement (want the same for your business).\n\n#AppDevelopment #WebsiteDesign #DigitalKerala #BuildInPublic #MadeInIndia #StartupIndia #Thiruvananthapuram #BusinessAutomation #KeralaStartup #SmallBusinessIndia"
+          "text": "If you sell plants, tuition, food or clothes from your phone, this is for you.\n\nRTO services app - licence, RC and permit steps in one place.\n\nYou get the catalogue, the order form and the WhatsApp button.\n\nWhatsApp +91 8848564359 with your requirement (your business type).\n\n#WebsiteDesign #DigitalKerala #BuildInPublic #MadeInIndia #StartupIndia #Thiruvananthapuram #BusinessAutomation #KeralaStartup #SmallBusinessIndia #AppDevelopment"
         },
         "x": {
           "label": "X post",
-          "text": "This app was built without a laptop, on a phone, in free tools.\nWhatsApp +91 8848564359\n#AppDevelopment #WebsiteDesign"
+          "text": "If you sell plants, tuition, food or clothes from your phone, this is for you.\nWhatsApp +91 8848564359\n#WebsiteDesign #DigitalKerala"
         },
         "telegram": {
           "label": "Telegram channel",
-          "text": "This app was built without a laptop, on a phone, in free tools.\n\nPlant store app - browse the plant catalogue and order on WhatsApp.\n\nFree tools only: no paid API, no subscription.\n\nWhatsApp +91 8848564359 with your requirement (want the same for your business).\n\n#AppDevelopment #WebsiteDesign #DigitalKerala #BuildInPublic"
+          "text": "If you sell plants, tuition, food or clothes from your phone, this is for you.\n\nRTO services app - licence, RC and permit steps in one place.\n\nYou get the catalogue, the order form and the WhatsApp button.\n\nWhatsApp +91 8848564359 with your requirement (your business type).\n\n#WebsiteDesign #DigitalKerala #BuildInPublic #MadeInIndia"
         },
         "status": {
           "label": "WhatsApp status",
-          "text": "This app was built without a laptop, on a phone, in free tools."
+          "text": "If you sell plants, tuition, food or clothes from your phone, this is for you."
         }
       },
       "extra": null,
@@ -130,14 +133,14 @@
         {
           "time": "0-3s",
           "shot": "Face to camera or product in hand, tight crop",
-          "onscreen": "This app was built without a laptop, on a phone, in free tools.",
-          "voice": "This app was built without a laptop, on a phone, in free tools."
+          "onscreen": "If you sell plants, tuition, food or clothes from your phone, this is for you.",
+          "voice": "If you sell plants, tuition, food or clothes from your phone, this is for you."
         },
         {
           "time": "3-8s",
           "shot": "Cut to product close-up, slow push in",
-          "onscreen": "Plant store app - browse the plant catalogue and order on WhatsApp",
-          "voice": "Plant store app - browse the plant catalogue and order on WhatsApp"
+          "onscreen": "RTO services app - licence, RC and permit steps in one place",
+          "voice": "RTO services app - licence, RC and permit steps in one place"
         },
         {
           "time": "8-15s",
@@ -156,23 +159,23 @@
     {
       "niche": "hiring",
       "label": "Hiring",
-      "angle": "who_we_want",
-      "hook": "Work from home, 4-day week, real commission.",
+      "angle": "how_it_works",
+      "hook": "How our hiring works: WhatsApp questions, then a video call, then a paid task.",
       "hooks": [
         {
-          "text": "Work from home, 4-day week, real commission.",
-          "score": 4
-        },
-        {
-          "text": "We want people who can talk to customers, not people who forward messages.",
+          "text": "How our hiring works: WhatsApp questions, then a video call, then a paid task.",
           "score": 2
         },
         {
-          "text": "Tamil Nadu and Haryana people welcome. English or Hindi needed.",
+          "text": "No resume black hole. Here is the actual hiring flow.",
+          "score": 2
+        },
+        {
+          "text": "Apply, get a WhatsApp reply the same week.",
           "score": 2
         }
       ],
-      "title": "Hiring AI Tools Expert | Thiruvananthapuram, Kerala | +91 8848564359",
+      "title": "Hiring Attendance Checking and Monitoring Executive | Thiruvananthapuram, Kerala | +91 8848564359",
       "trend": {
         "title": "Best Certifications to Work from Home: Top Options to Build Remote Skills - Coursera",
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OV05tTzRlZlJhTTNkTFNZc1JQdlh4N3NrR0NOX3VVZVhHLWxWdzdNQmNGSURIZWhmSFVJdmJLbmVnYVFNdXNsNVVfWTU5S0I2NU5tUkpkNDJ0emdoUEdrYnBCdHVFQjVUYkk0bDh6N2xRR1BKZXNVY0c4OA?oc=5",
@@ -181,23 +184,23 @@
       "platforms": {
         "facebook": {
           "label": "Facebook post / Marketplace",
-          "text": "Work from home, 4-day week, real commission.\n\nOpen roles: Sales Consultant, Social Media Automation Expert and Manager, AI Tools Expert.\n\nLaptop needed only for the social media role.\n\nScreening happens on WhatsApp first, then a short video call.\n\nWhatsApp +91 8848564359 with your requirement (HIRE).\n\n#JobOpening #SalesJobs #KeralaJobs #RemoteJobs #FresherJobs"
+          "text": "How our hiring works: WhatsApp questions, then a video call, then a paid task.\n\nStep 1: send your name, city and role on WhatsApp.\n\nStep 2: short WhatsApp screening questions.\n\nStep 3: video call, then a small paid task.\n\nWhatsApp +91 8848564359 with your requirement (HIRE).\n\n#SalesJobs #KeralaJobs #RemoteJobs #FresherJobs #Commission"
         },
         "instagram": {
           "label": "Instagram caption",
-          "text": "Work from home, 4-day week, real commission.\n\nOpen roles: Sales Consultant, Social Media Automation Expert and Manager, AI Tools Expert.\n\nLaptop needed only for the social media role.\n\nScreening happens on WhatsApp first, then a short video call.\n\nWhatsApp +91 8848564359 with your requirement (HIRE).\n\n#JobOpening #SalesJobs #KeralaJobs #RemoteJobs #FresherJobs #Commission #JobAlert #IndiaJobs #Hiring #WorkFromHome"
+          "text": "How our hiring works: WhatsApp questions, then a video call, then a paid task.\n\nStep 1: send your name, city and role on WhatsApp.\n\nStep 2: short WhatsApp screening questions.\n\nStep 3: video call, then a small paid task.\n\nWhatsApp +91 8848564359 with your requirement (HIRE).\n\n#SalesJobs #KeralaJobs #RemoteJobs #FresherJobs #Commission #JobAlert #IndiaJobs #Hiring #WorkFromHome #JobOpening"
         },
         "x": {
           "label": "X post",
-          "text": "Work from home, 4-day week, real commission.\nWhatsApp +91 8848564359\n#JobOpening #SalesJobs"
+          "text": "How our hiring works: WhatsApp questions, then a video call, then a paid task.\nWhatsApp +91 8848564359\n#SalesJobs #KeralaJobs"
         },
         "telegram": {
           "label": "Telegram channel",
-          "text": "Work from home, 4-day week, real commission.\n\nOpen roles: Sales Consultant, Social Media Automation Expert and Manager, AI Tools Expert.\n\nLaptop needed only for the social media role.\n\nWhatsApp +91 8848564359 with your requirement (HIRE).\n\n#JobOpening #SalesJobs #KeralaJobs #RemoteJobs"
+          "text": "How our hiring works: WhatsApp questions, then a video call, then a paid task.\n\nStep 1: send your name, city and role on WhatsApp.\n\nStep 2: short WhatsApp screening questions.\n\nWhatsApp +91 8848564359 with your requirement (HIRE).\n\n#SalesJobs #KeralaJobs #RemoteJobs #FresherJobs"
         },
         "status": {
           "label": "WhatsApp status",
-          "text": "Work from home, 4-day week, real commission."
+          "text": "How our hiring works: WhatsApp questions, then a video call, then a paid task."
         }
       },
       "extra": null,
@@ -205,14 +208,14 @@
         {
           "time": "0-3s",
           "shot": "Face to camera or product in hand, tight crop",
-          "onscreen": "Work from home, 4-day week, real commission.",
-          "voice": "Work from home, 4-day week, real commission."
+          "onscreen": "How our hiring works: WhatsApp questions, then a video call, then a paid task.",
+          "voice": "How our hiring works: WhatsApp questions, then a video call, then a paid task."
         },
         {
           "time": "3-8s",
           "shot": "Cut to product close-up, slow push in",
-          "onscreen": "AI Tools Expert - performance based",
-          "voice": "AI Tools Expert - performance based"
+          "onscreen": "Attendance Checking and Monitoring Executive - performance based",
+          "voice": "Attendance Checking and Monitoring Executive - performance based"
         },
         {
           "time": "8-15s",
@@ -231,48 +234,48 @@
     {
       "niche": "cyravo",
       "label": "CYRAVO (app for sale)",
-      "angle": "what_it_does",
-      "hook": "CYRAVO SecureBuild AI: $4,999 negotiable.",
+      "angle": "for_sale_pitch",
+      "hook": "For sale: CYRAVO SecureBuild AI, $4,999 negotiable.",
       "hooks": [
         {
-          "text": "CYRAVO SecureBuild AI: $4,999 negotiable.",
+          "text": "For sale: CYRAVO SecureBuild AI, $4,999 negotiable.",
           "score": 4
         },
         {
-          "text": "An AI scanner that reads your app code and flags security holes.",
-          "score": 2
+          "text": "$4,999 negotiable for the code, brand, design assets and one week handover.",
+          "score": 4
         },
         {
-          "text": "Before you ship, run one scan. That is the whole idea.",
+          "text": "Buying a small SaaS beats building one from zero.",
           "score": 2
         }
       ],
       "title": "CYRAVO SecureBuild AI | AI app security scanner | $4,999 negotiable",
       "trend": {
-        "title": "ZeroNorth - Application Security Orchestration - yespress.io",
-        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5IQThnM09mcjNuRW9odnVIVXFmLW91Z1ZVVHRxMU9IZk05czRLa1lhVEh0X2ZieElsNTB5bTMxSjU0b28?oc=5",
-        "source": "Google News"
+        "title": "Critical security update in Home Assistant 2026.12.2",
+        "link": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+        "source": "Hacker News"
       },
       "platforms": {
         "facebook": {
           "label": "Facebook post / Marketplace",
-          "text": "CYRAVO SecureBuild AI: $4,999 negotiable.\n\nCYRAVO SecureBuild AI - AI app security scanner. Sale includes source, brand, design assets and one week handover.\n\nPlanner and security scanner work today. Other modules are scaffolded, and the listing says so.\n\nWhatsApp +91 8848564359 with your requirement (CYRAVO demo).\n\n#Acquisition #IndieHacker #BuildInPublic #AppSecurity #StartupForSale"
+          "text": "For sale: CYRAVO SecureBuild AI, $4,999 negotiable.\n\nCYRAVO SecureBuild AI - AI app security scanner. Sale includes source, brand, design assets and one week handover.\n\nSale includes source, brand, design assets and one week of handover.\n\nListed on SideProjectors, DealMyApp and Buy-Startups.\n\nWhatsApp +91 8848564359 with your requirement (CYRAVO).\n\n#IndieHacker #BuildInPublic #AppSecurity #StartupForSale #Founder"
         },
         "instagram": {
           "label": "Instagram caption",
-          "text": "CYRAVO SecureBuild AI: $4,999 negotiable.\n\nCYRAVO SecureBuild AI - AI app security scanner. Sale includes source, brand, design assets and one week handover.\n\nPlanner and security scanner work today. Other modules are scaffolded, and the listing says so.\n\nWhatsApp +91 8848564359 with your requirement (CYRAVO demo).\n\n#Acquisition #IndieHacker #BuildInPublic #AppSecurity #StartupForSale #Founder #SideProject #NoCode #SaaS #MicroSaaS"
+          "text": "For sale: CYRAVO SecureBuild AI, $4,999 negotiable.\n\nCYRAVO SecureBuild AI - AI app security scanner. Sale includes source, brand, design assets and one week handover.\n\nSale includes source, brand, design assets and one week of handover.\n\nListed on SideProjectors, DealMyApp and Buy-Startups.\n\nWhatsApp +91 8848564359 with your requirement (CYRAVO).\n\n#IndieHacker #BuildInPublic #AppSecurity #StartupForSale #Founder #SideProject #NoCode #SaaS #MicroSaaS #Acquisition"
         },
         "x": {
           "label": "X post",
-          "text": "CYRAVO SecureBuild AI: $4,999 negotiable.\nWhatsApp +91 8848564359\n#Acquisition #IndieHacker"
+          "text": "For sale: CYRAVO SecureBuild AI, $4,999 negotiable.\nWhatsApp +91 8848564359\n#IndieHacker #BuildInPublic"
         },
         "telegram": {
           "label": "Telegram channel",
-          "text": "CYRAVO SecureBuild AI: $4,999 negotiable.\n\nCYRAVO SecureBuild AI - AI app security scanner. Sale includes source, brand, design assets and one week handover.\n\nPlanner and security scanner work today. Other modules are scaffolded, and the listing says so.\n\nWhatsApp +91 8848564359 with your requirement (CYRAVO demo).\n\n#Acquisition #IndieHacker #BuildInPublic #AppSecurity"
+          "text": "For sale: CYRAVO SecureBuild AI, $4,999 negotiable.\n\nCYRAVO SecureBuild AI - AI app security scanner. Sale includes source, brand, design assets and one week handover.\n\nSale includes source, brand, design assets and one week of handover.\n\nWhatsApp +91 8848564359 with your requirement (CYRAVO).\n\n#IndieHacker #BuildInPublic #AppSecurity #StartupForSale"
         },
         "status": {
           "label": "WhatsApp status",
-          "text": "CYRAVO SecureBuild AI: $4,999 negotiable."
+          "text": "For sale: CYRAVO SecureBuild AI, $4,999 negotiable."
         }
       },
       "extra": null,
@@ -280,8 +283,8 @@
         {
           "time": "0-3s",
           "shot": "Face to camera or product in hand, tight crop",
-          "onscreen": "CYRAVO SecureBuild AI: $4,999 negotiable.",
-          "voice": "CYRAVO SecureBuild AI: $4,999 negotiable."
+          "onscreen": "For sale: CYRAVO SecureBuild AI, $4,999 negotiable.",
+          "voice": "For sale: CYRAVO SecureBuild AI, $4,999 negotiable."
         },
         {
           "time": "3-8s",
@@ -352,6 +355,12 @@
     ],
     "leads": [
       {
+        "title": "Instagram Money Calculator | Estimated Instagram Influencer Earnings per Post - Influencer Marketing Hub",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zTnZqRmZjUnJNNl9XX3FOeXBLYlFzNVMtOUdzcXVGQkxEWjQ4R296STMwNk9OQk5SNVY2SlZETjVnTm52eXRGREp5ZlFPajNGeC1ueVJ6cTJtZFNncFVBRFFTempaS08yVnlUd3drOA?oc=5",
+        "source": "Google News",
+        "date": "11 Dec 2026"
+      },
+      {
         "title": "Creator Equity: A New Model for Influencer Partnerships - Agency Reporter",
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rYVZqM3N2amdLMkdWVGE1NWhlUG8zOEoxSi1NRHNRb0hwb2hPZUY2Tzd1NGxReTJWSjBnRkFRSnZfaTBYMTZ1ZDZidnFqOXdubnpVekZ1OXpzcEM4NEt4NUhOZkxHS1RlM01pclY2SXRndmR6?oc=5",
         "source": "Google News",
@@ -370,22 +379,16 @@
         "date": "23 Nov 2026"
       },
       {
-        "title": "MARS Cosmetics Hosts Creator Partnership Discussion at Meta's Gurugram Office - Indian Retailer",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSEpPNFQzd1Nqc2oxTFM1d2ZHMmxTdVpDamozZU1nWGhWZTVIazdQVHZrTG9td0daamxjT3JNOFBiYU1qNHI3Q1ZPRVQ3Nkpaa2hVbDZPd1JhSlFJN241ZlJqaERrVjR2MGV2dl84LWNLU1hET2U2YXFBWktUVkRHaDJSNFpUeXl5LWRuTjhudklwcE9CRlpnVVNBcHp1YnZhOFFhUlE5TXQwOHZfY2hyVFdfRFA2WmlEX1RpVmRkcWlfOHQ4c1o0N0tSeHZzNzd1UlQw?oc=5",
-        "source": "Google News",
-        "date": "23 Nov 2026"
-      },
-      {
         "title": "From Brand Collaborations to Brand Ownership: India's Creator Economy - Youth Incorporated Magazine",
         "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBra25JVTJZLVVaX0lzTlpBcUFZaktQRmo2eWlzM2ZQYVBWLUtMeVNWaVFVVWEzZzVuLXo3b0dBT0lmcnluTGpOSlp5YUdhMXBMUVJFNGFkcEJYN2QxZ0drbGlfRlRFNHV2SGpOSlIycXctTjN2RXFaeg?oc=5",
         "source": "Google News",
         "date": "30 Oct 2026"
       },
       {
-        "title": "Beyond brand deals: Amazon opens 50,000 brands to creators in India in monetisation push - Moneycontrol.com",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNnF1aTFWSHhJSDEwWnpmSFl4bXJ1REtMeFh6NGRNbVZ5MktPeTgwWGFQS1ZhSUtuSFFSc2NudDRoeG9aN1dIT1dqWmJIV0Y0VVJqbmxZLW9ncUhpVjZjaW43WFAzUWhiWmNkZmJTR3VQX3NET25Oazc1eGlqR1AyT1ZvY19rQlBPSF9EdW9vN1RrMmFtTi1BQ1lwZnpjOTZnaUpTQjRLZlNCb0VxNEF0a3NEa1hqZUwzSFlsNmluT1VZU004U0VvQ09oV0FpVnJVREcxZk5jVdIB3AFBVV95cUxOTGhGaUZtS25EUW5fTGdjbEFCWFFpTC12OUpVTk5NbnhDN1FyclJsX1pQYmpwWHU4ME96cHdMU1VLTndHY3NnU0dUNTlNbUhIRDBrN2hHLWRiMGpQZjlvejh1T1dBQVN4akJSRzVGbl9RQjZiUURzd29DSXJSai1LMV9Kbkk5SkZnbTR4Z1A4NFo1c3RXMWJndVNwX0pUbWNxUmRVY0dvLTR5ZFFCRXJDMi1RWDJPMDVheXZneHQzZVFPQkU3NUJaLTlIZWhpdjdOeVRzVG5DaWlQdTNu?oc=5",
+        "title": "MARS Cosmetics Hosts Creator Partnership Discussion at Meta's Gurugram Office - Indian Retailer",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSEpPNFQzd1Nqc2oxTFM1d2ZHMmxTdVpDamozZU1nWGhWZTVIazdQVHZrTG9td0daamxjT3JNOFBiYU1qNHI3Q1ZPRVQ3Nkpaa2hVbDZPd1JhSlFJN241ZlJqaERrVjR2MGV2dl84LWNLU1hET2U2YXFBWktUVkRHaDJSNFpUeXl5LWRuTjhudklwcE9CRlpnVVNBcHp1YnZhOFFhUlE5TXQwOHZfY2hyVFdfRFA2WmlEX1RpVmRkcWlfOHQ4c1o0N0tSeHZzNzd1UlQw?oc=5",
         "source": "Google News",
-        "date": "08 Sep 2026"
+        "date": "23 Nov 2026"
       },
       {
         "title": "Bringing brands and creators together to help you earn more - blog.google",
@@ -406,12 +409,6 @@
         "date": "24 Sep 2026"
       },
       {
-        "title": "MARS Cosmetics Collaborates with Meta to Spotlight the Future of Brand-Creator Partnerships - Passionate In Marketing",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSVYzWGRFN1BVbFI5ZHgyMFhhSGtFT05pVkx0UTlIckVnMHZSTmtUZ0Y3dnJtcTVBYzVIQlU4MHg3LWxCQnpzdk93WVY3VW9wQXl4Y0E1ZktlRkpVUDJhS0xKTVBFdmIxZTdzbTNEOVlFZTc2OTlGZ3pvT052QnVwOTFZZERnR1MxZDFWTC11WDcwcFJCWkNybTJTYmtVRm1OeDVKVGNOTHJrU3B4cUFvWFdJdmdCQ3kxTHZEcVRiVTJoTXl0bWdTTTNB?oc=5",
-        "source": "Google News",
-        "date": "23 Nov 2026"
-      },
-      {
         "title": "How To Make Money on Facebook: 8 Best Ways (2027) - Shopify",
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JeWRvZGRJNC00WDVEMWg3QnZSanQzRk0yM21ERnI3SFVRUGhKbVVQOUZtb1I2LVNQQlBxdjFXVTRjM2hpRUJmcGgzUjRkNE03WHlFSms0c1ZXOE1ULWZyYnlFWFo?oc=5",
         "source": "Google News",
@@ -422,6 +419,12 @@
         "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQdDBZRFgwVFREaVIzUXQzMHFxVWw2VDB5OFBpV2o5NVN3NVZ4TEh4ZEhmTEp4ZTd2bDZsWXhOVVRkN2xfcXgxaVBMVlc0ZWUwMzZDUlFOMHZQZW5UelZwU0M1SVBORmtPOEFURW5OdGRJeWZubGVXY0FvZGNVYW5UejNvYzRLNVpfVEhlRllOVHI4bGc4M3MtWk9XRnJ3cHR3WTk4bHhxODhLRW1pSElTbFJhSnQ4ZkVOUkNBTm9fMTQxSHhNRHZEZDVmNzYzUEZZMTh1UDhOaTBWT0hoRkNZU0dxQmtvUHR1QXNiLWFHdGZ2Tm1xampWRkJ3XzcxaVRYcmZlTWZRS1pBa2t4RlViUkh6bVZRSFJ6TWdLSTY0SkNuSnljRFN6SXln0gGvAkFVX3lxTFB3Q3NkUF8zMkJDTk9aLWFzX3BGRGdQMXJtMC1Pd2plZVVHNEt5dWZVWGl2TUo3MzRHRjRPbzZoV1JZcVVrLXhNdTlVVVM2dGVLRDlucE5PUDVubWVRWU9uQ3NidUJISWlfVG8tSjhhb2pPeFVFaEp2OVp6aFUzdnBNTHNEMnh2bWhwS2V2MS1kclZpYUxxTkVMNlc3UGtLVzZtN0Y5cE1UejJGTGUtWHJGMVFPZ2h6bDdjLU45dXBCWEpHcUxqYl9KcnJOdk9UelBhRm9vSEllZldCNk5MS2ZsMFFTN0xpUTU3ejJVdWtmOEFyTGF6ZzN0ajRQT3RPT0w1OFhaaklGWXdkQmZGcGlnUFFOOWswSy1aX0puOU9ySHc2RW5LcExQSUVTUEY4dw?oc=5",
         "source": "Google News",
         "date": "31 Jul 2026"
+      },
+      {
+        "title": "What is the Amazon Influencer Program? Your questions answered. - About Amazon",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRDBGQVotZWZUY3RxWXZJLTVpYjQtVW5WRWpfSlJSNEdQbWFIZGt2OWx2bC1jelhLblhuT1RoLV9EN3laeDllaGNMTVV6d0lhTXdCWnlBOWJKR3BpNDRud1k0NlhCSUljcE1uN2F4aGJVUTRacVkzS1BkdF9ZLVlDNw?oc=5",
+        "source": "Google News",
+        "date": "16 Sep 2026"
       }
     ],
     "rules": [
@@ -431,6 +434,20 @@
       "Kerala address accepted"
     ],
     "offers": [
+      {
+        "brand": "Nivea",
+        "title": "Nivea Youtube Barter Collaboration",
+        "kind": "Barter",
+        "pays": "",
+        "follower_rule": "not stated",
+        "no_minimum": false,
+        "pro_only": false,
+        "line": "Nivea Youtube Barter Collaboration",
+        "source": "CollabForms by Collancer",
+        "url": "https://www.collabformsbycollancer.online/",
+        "key": "37b9bff8090d",
+        "new": true
+      },
       {
         "brand": "Spacez",
         "title": "Spacez Creator Program",
@@ -443,7 +460,7 @@
         "source": "CollabForms by Collancer",
         "url": "https://www.collabformsbycollancer.online/",
         "key": "f87e3b0a03fc",
-        "new": true
+        "new": false
       },
       {
         "brand": "Plum",
@@ -676,7 +693,7 @@
     {
       "name": "Google News (collabs)",
       "ok": true,
-      "detail": "115 items"
+      "detail": "117 items"
     }
   ],
   "log": [
@@ -684,31 +701,31 @@
     "hackernews ok -> 15",
     "news ok 'indoor plants India' -> 100",
     "news ok 'houseplants trending' -> 100",
-    "news ok 'gardening Kerala' -> 86",
+    "news ok 'gardening Kerala' -> 88",
     "news ok 'rare plants India nursery' -> 79",
     "news ok 'Kerala startup app launch' -> 78",
-    "news ok 'small business website India' -> 78",
-    "news ok 'RTO services online Kerala' -> 62",
+    "news ok 'small business website India' -> 79",
+    "news ok 'RTO services online Kerala' -> 60",
     "news ok 'work from home jobs India' -> 100",
-    "news ok 'remote sales jobs India hiring' -> 78",
+    "news ok 'remote sales jobs India hiring' -> 77",
     "news ok 'micro saas acquisition' -> 54",
     "news ok 'indie hacker app sale' -> 5",
     "news ok 'app security scanner' -> 100",
-    "news ok 'brand collaboration creators India apply' -> 76",
+    "news ok 'brand collaboration creators India apply' -> 78",
     "news ok 'influencer barter collaboration India' -> 30",
     "news ok 'UGC creator casting call India' -> 9",
     "plants: 2 trend matches",
     "card ok plants.png",
     "apps: 2 trend matches",
     "card ok apps.png",
-    "hiring: 2 trend matches",
+    "hiring: 1 trend matches",
     "card ok hiring.png",
     "cyravo: 2 trend matches",
     "card ok cyravo.png",
     "collab render CollabForms by Collancer -> rendered",
-    "collab ok CollabForms by Collancer (7698 chars, changed=True)",
+    "collab ok CollabForms by Collancer (7780 chars, changed=True)",
     "collab ok Influencers of India (3491 chars, changed=True)",
-    "collab ok The Influencer Program casting calls (35549 chars, changed=True)",
-    "collab offers: 33 parsed, 16 pass the follower filter"
+    "collab ok The Influencer Program casting calls (35552 chars, changed=True)",
+    "collab offers: 34 parsed, 17 pass the follower filter"
   ]
 }
