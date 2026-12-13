@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T07:54:38.569017+05:30",
+  "generated_at": "2026-12-13T08:00:46.310580+05:30",
   "language": "Hindi",
   "drafts": [
     {
@@ -313,7 +313,7 @@
         "brand": "CollabForms by Collancer",
         "url": "https://www.collabformsbycollancer.online/",
         "status": "read ok",
-        "changed": true,
+        "changed": false,
         "found": [
           "no follower",
           "barter",
@@ -328,7 +328,7 @@
         "brand": "Influencers of India",
         "url": "https://www.influencersinindia.com/",
         "status": "read ok",
-        "changed": true,
+        "changed": false,
         "found": [
           "product",
           "ugc"
@@ -340,7 +340,7 @@
         "brand": "The Influencer Program casting calls",
         "url": "https://theinfluencerprogram.com/casting-calls/",
         "status": "read ok",
-        "changed": true,
+        "changed": false,
         "found": [
           "no follower",
           "paid",
@@ -446,7 +446,7 @@
         "source": "CollabForms by Collancer",
         "url": "https://www.collabformsbycollancer.online/",
         "key": "37b9bff8090d",
-        "new": true
+        "new": false
       },
       {
         "brand": "Spacez",
@@ -693,7 +693,7 @@
     {
       "name": "Google News (collabs)",
       "ok": true,
-      "detail": "117 items"
+      "detail": "116 items"
     }
   ],
   "log": [
@@ -711,7 +711,7 @@
     "news ok 'micro saas acquisition' -> 54",
     "news ok 'indie hacker app sale' -> 5",
     "news ok 'app security scanner' -> 100",
-    "news ok 'brand collaboration creators India apply' -> 78",
+    "news ok 'brand collaboration creators India apply' -> 77",
     "news ok 'influencer barter collaboration India' -> 30",
     "news ok 'UGC creator casting call India' -> 9",
     "plants: 2 trend matches",
@@ -723,9 +723,9 @@
     "cyravo: 2 trend matches",
     "card ok cyravo.png",
     "collab render CollabForms by Collancer -> rendered",
-    "collab ok CollabForms by Collancer (7780 chars, changed=True)",
-    "collab ok Influencers of India (3491 chars, changed=True)",
-    "collab ok The Influencer Program casting calls (35552 chars, changed=True)",
+    "collab ok CollabForms by Collancer (7780 chars, changed=False)",
+    "collab ok Influencers of India (3491 chars, changed=False)",
+    "collab ok The Influencer Program casting calls (35552 chars, changed=False)",
     "collab offers: 34 parsed, 17 pass the follower filter"
   ]
 }
