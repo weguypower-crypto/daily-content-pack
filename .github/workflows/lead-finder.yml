@@ -2,8 +2,17 @@ name: Kerala lead finder
 
 on:
   schedule:
-    - cron: "30 2 * * *"   # 08:00 IST every morning
+    - cron: "0 2 * * *"    # 07:30 IST
+    - cron: "30 2 * * *"   # 08:00 IST
+    - cron: "0 3 * * *"    # 08:30 IST
+    - cron: "30 3 * * *"   # 09:00 IST
+    - cron: "0 4 * * *"    # 09:30 IST
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Run even if today's pack already exists"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -14,14 +23,32 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+      - name: Check whether today's pack already exists
+        id: guard
+        run: |
+          today=$(TZ=Asia/Kolkata date +%F)
+          if [ "${{ inputs.force }}" = "true" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            echo "Forced run."
+          elif [ -f last_run.json ] && grep -q "\"run_at\": \"$today" last_run.json; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Already ran today ($today) - nothing to do."
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            echo "No pack for $today yet - running."
+          fi
       - uses: actions/setup-python@v5
+        if: steps.guard.outputs.skip != 'true'
         with:
           python-version: "3.11"
       - name: Find businesses and check their websites
+        if: steps.guard.outputs.skip != 'true'
         run: python3 leadfinder.py --stage all
       - name: Show the summary
+        if: steps.guard.outputs.skip != 'true'
         run: cat summary.md >> $GITHUB_STEP_SUMMARY
       - name: Save the list in the repo
+        if: steps.guard.outputs.skip != 'true'
         run: |
           git config user.name "lead-finder-bot"
           git config user.email "actions@users.noreply.github.com"
