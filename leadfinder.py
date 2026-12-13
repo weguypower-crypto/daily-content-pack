@@ -13,9 +13,13 @@ from datetime import datetime, timezone, timedelta
 
 IST = timezone(timedelta(hours=5, minutes=30))
 AREAS = {
-    "Kollam":     (8.82, 76.52, 8.95, 76.64),
-    "Punalur":    (8.97, 76.88, 9.06, 76.98),
-    "Trivandrum": (8.44, 76.88, 8.57, 77.00),
+    "Kollam":       (8.82, 76.52, 8.95, 76.64),
+    "Punalur":      (8.97, 76.88, 9.06, 76.98),
+    "Trivandrum":   (8.44, 76.88, 8.57, 77.00),
+    "Adoor":        (9.10, 76.66, 9.20, 76.80),
+    "Pandalam":     (9.20, 76.66, 9.30, 76.80),
+    "Kozhencherry": (9.30, 76.68, 9.40, 76.86),
+    "Thiruvalla":   (9.34, 76.50, 9.44, 76.62),
 }
 MIRRORS = ["https://maps.mail.ru/osm/tools/overpass/api/interpreter",
            "https://overpass.kumi.systems/api/interpreter",
