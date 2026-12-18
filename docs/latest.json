@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T11:18:47.341296+05:30",
-  "language": "Malayalam",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T10:46:41.292267+05:30",
+  "language": "English",
   "drafts": [
     {
       "niche": "plants",
       "label": "Ornamental plants",
-      "angle": "myth_buster",
-      "hook": "Myth: indoor plants need daily watering. They do not.",
+      "angle": "price_list",
+      "hook": "Anthurium (red) ₹500, Silver Aglaonema ₹200. Which one for your home?",
       "hooks": [
         {
-          "text": "Myth: indoor plants need daily watering. They do not.",
-          "score": 2
+          "text": "Anthurium (red) ₹500, Silver Aglaonema ₹200. Which one for your home?",
+          "score": 5
         },
         {
-          "text": "Your plant is not dying of thirst. Check the light first.",
-          "score": 2
+          "text": "Plants under ₹200 that still look expensive.",
+          "score": 4
         },
         {
-          "text": "Three plant myths that cost people money in Kerala.",
+          "text": "Today's plant price list, straight from the nursery shelf.",
           "score": 2
         }
       ],
-      "title": "Mixed cuttings ₹30 | Thiruvananthapuram, Kerala | +91 8848564359",
+      "title": "Anthurium (red) ₹500 | Thiruvananthapuram, Kerala | +91 8848564359",
       "trend": {
         "title": "High-Drama Houseplants and Indoor Edibles Are About to Be Everywhere, According to This 2027 Plant Trend Report - Real Simple",
         "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OczN2WTNUc25uc3JaMHFNcnVla3N2eFhDeElQQk8xR2dyR3J1cTJPUDZRR1hfb2V5QnFma1hrVkdEN0ZKODF6LU9lMUJzRjNMbmF5djNaLUEwWFQxNWxZekZYNGE5X2xEeXlCbmRJb2dXOUh5TWtGc2x5di14Zw?oc=5",
@@ -31,47 +31,44 @@
       "platforms": {
         "facebook": {
           "label": "Facebook post / Marketplace",
-          "text": "Myth: indoor plants need daily watering. They do not.\n\nRepot when roots come out of the drainage hole, not on a fixed date.\n\nStart with Mixed cuttings at ₹30 - cuttings, ready to root.\n\nWhatsApp +91 8848564359 with your requirement (plant name + pincode).\n\n#IndoorPlants #HouseplantsIndia #Anthurium #Aglaonema #PlantLover"
+          "text": "Anthurium (red) ₹500, Silver Aglaonema ₹200. Which one for your home?\n\nAnthurium (red) ₹500 | Anthurium (large) ₹700 | Silver Aglaonema ₹200\n\nAnthurium (red): flowering, pot included.\n\nCourier all over India, prepaid.\n\nWhatsApp +91 8848564359 with your requirement (plant name + pincode).\n\n#HouseplantsIndia #Anthurium #Aglaonema #PlantLover #PlantsOfInstagram"
         },
         "instagram": {
           "label": "Instagram caption",
-          "text": "Myth: indoor plants need daily watering. They do not.\n\nRepot when roots come out of the drainage hole, not on a fixed date.\n\nStart with Mixed cuttings at ₹30 - cuttings, ready to root.\n\nWhatsApp +91 8848564359 with your requirement (plant name + pincode).\n\n#IndoorPlants #HouseplantsIndia #Anthurium #Aglaonema #PlantLover #PlantsOfInstagram #Thiruvananthapuram #Trivandrum #Kerala #GreenHome #PlantNursery #GiftAPlant"
+          "text": "Anthurium (red) ₹500, Silver Aglaonema ₹200. Which one for your home?\n\nAnthurium (red) ₹500 | Anthurium (large) ₹700 | Silver Aglaonema ₹200\n\nAnthurium (red): flowering, pot included.\n\nCourier all over India, prepaid.\n\nWhatsApp +91 8848564359 with your requirement (plant name + pincode).\n\n#HouseplantsIndia #Anthurium #Aglaonema #PlantLover #PlantsOfInstagram #Thiruvananthapuram #Trivandrum #Kerala #GreenHome #PlantNursery #GiftAPlant #UrbanJungle"
         },
         "x": {
           "label": "X post",
-          "text": "Myth: indoor plants need daily watering. They do not.\nWhatsApp +91 8848564359\n#IndoorPlants #HouseplantsIndia"
+          "text": "Anthurium (red) ₹500, Silver Aglaonema ₹200. Which one for your home?\nWhatsApp +91 8848564359\n#HouseplantsIndia #Anthurium"
         },
         "telegram": {
           "label": "Telegram channel",
-          "text": "Myth: indoor plants need daily watering. They do not.\n\nRepot when roots come out of the drainage hole, not on a fixed date.\n\nStart with Mixed cuttings at ₹30 - cuttings, ready to root.\n\nWhatsApp +91 8848564359 with your requirement (plant name + pincode).\n\n#IndoorPlants #HouseplantsIndia #Anthurium #Aglaonema"
+          "text": "Anthurium (red) ₹500, Silver Aglaonema ₹200. Which one for your home?\n\nAnthurium (red) ₹500 | Anthurium (large) ₹700 | Silver Aglaonema ₹200\n\nAnthurium (red): flowering, pot included.\n\nWhatsApp +91 8848564359 with your requirement (plant name + pincode).\n\n#HouseplantsIndia #Anthurium #Aglaonema #PlantLover"
         },
         "status": {
           "label": "WhatsApp status",
-          "text": "Myth: indoor plants need daily watering. They do not."
+          "text": "Anthurium (red) ₹500, Silver Aglaonema ₹200. Which one for your home?"
         }
       },
-      "extra": {
-        "label": "Malayalam version (plant listing rotation)",
-        "text": "ഇന്നത്തെ വില 📋\nAnthurium (red) ₹500\nAnthurium (large) ₹700\nSilver Aglaonema ₹200\n\n🚚 ഇന്ത്യയിലെല്ലാം കൊറിയർ\n📱 WhatsApp +91 8848564359 — ചെടിയുടെ പേരും പിൻകോഡും അയക്കുക."
-      },
+      "extra": null,
       "reel": [
         {
           "time": "0-3s",
           "shot": "Face to camera or product in hand, tight crop",
-          "onscreen": "Myth: indoor plants need daily watering. They do not.",
-          "voice": "Myth: indoor plants need daily watering. They do not."
+          "onscreen": "Anthurium (red) ₹500, Silver Aglaonema ₹200. Which one for your home?",
+          "voice": "Anthurium (red) ₹500, Silver Aglaonema ₹200. Which one for your home?"
         },
         {
           "time": "3-8s",
           "shot": "Cut to product close-up, slow push in",
-          "onscreen": "Mixed cuttings at ₹30",
-          "voice": "Mixed cuttings at ₹30"
+          "onscreen": "Anthurium (red) at ₹500",
+          "voice": "Anthurium (red) at ₹500"
         },
         {
           "time": "8-15s",
           "shot": "Cut to wider shot, hand demonstrating",
-          "onscreen": "Cuttings, ready to root",
-          "voice": "Cuttings, ready to root"
+          "onscreen": "Flowering, pot included",
+          "voice": "Flowering, pot included"
         },
         {
           "time": "15-20s",
@@ -84,48 +81,48 @@
     {
       "niche": "apps",
       "label": "Apps and website service",
-      "angle": "who_its_for",
-      "hook": "If you sell plants, tuition, food or clothes from your phone, this is for you.",
+      "angle": "problem_solution",
+      "hook": "Your customer asks for the price on WhatsApp and you reply at midnight.",
       "hooks": [
         {
-          "text": "If you sell plants, tuition, food or clothes from your phone, this is for you.",
+          "text": "Your customer asks for the price on WhatsApp and you reply at midnight.",
           "score": 2
         },
         {
-          "text": "Three kinds of business that need a website today, not next month.",
+          "text": "Small business owners lose orders because nobody answers fast enough.",
           "score": 2
         },
         {
-          "text": "Website and app build for small business is for shops that take orders on WhatsApp.",
+          "text": "Plant store app: the boring reply work, automated.",
           "score": 2
         }
       ],
-      "title": "Website and app build for small business | Thiruvananthapuram, Kerala",
+      "title": "Plant store app | Thiruvananthapuram, Kerala",
       "trend": {
-        "title": "Top 10 Best Job Search Apps In India In 2027 - Inventiva",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON21SN2tWcENPU25IcW5xc29UYjh0MXlxeXRoZ0dLNHprMEpPWVpoazRUM2pTVVVRNEJ6Sng0bmE3bmtFODVydHE1QlhzTC1CeVV5NVFHYW90Y3M2c0ZZcWRZYWVaTi1TbXlFdEY2bGNncVdYT1pORkFNQjlHWFQwQ25fUnE5Wm8?oc=5",
+        "title": "How India’s Indie Developers and Bloggers Are Turning Side Projects into Tradable Digital Asset - TheWire.in",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZzBjd3FaOFpkSllJU2VkaHdOMGItUnlSX2xCMXBIUm5pbC11RFc1ejJJb0d6NHp5Y3pwOEJCWjU5YkJSTFVLVFhNTGhyTDZ5b1hHWjVhQ05TcFpFM1MycERvOGpKX0d3ZVVBTG12SWZNaTMwVFVnSVZzWFFZX1JmVmg5Zks3blhmWi1vYy1LbDZleGd5ZnBJby1RRHhIZ2dzU1hrSHJlRzlZSzhnYXhQZUJ4SGk1ZnlQa3U2XzAtcFBSdmNybFhfNjJaMFQxZmRHandGdTNVSUxDZ004VmlMU1RuZ2k5R2pabEFfTlVn0gHuAUFVX3lxTE5nMGN3cVo4WmRKWUlTZWRod04wYi1SeVJfbEIxcEhSbmlsLXVEVzV6MklvR3o0enljenA4QkJaNTliQlJMVUtUWE1MaHJMNnlvWEdaNWFDTlNwWkUzUzJwRG84akpfR3dlVUFMbXZJZk1pMzBUVWdJVnNYUVlfUmZWaDlmSzduWGZaLW9jLUtsNmV4Z3lmcElvLVFEeEhnZ3NTWGtIcmVHOVlLOGdheFBlQnhIaTVmeVBrdTZfMC1wUFJ2Y3JsWF82MlowVDFmZEdqd0Z1M1VJTENnTThWaUxTVG5naTlHalpsQV9OVWc?oc=5",
         "source": "Google News"
       },
       "platforms": {
         "facebook": {
           "label": "Facebook post / Marketplace",
-          "text": "If you sell plants, tuition, food or clothes from your phone, this is for you.\n\nWebsite and app build for small business - catalogue, order form, WhatsApp orders.\n\nYou get the catalogue, the order form and the WhatsApp button.\n\nWhatsApp +91 8848564359 with your requirement (your business type).\n\n#StartupIndia #Thiruvananthapuram #BusinessAutomation #KeralaStartup #SmallBusinessIndia"
+          "text": "Your customer asks for the price on WhatsApp and you reply at midnight.\n\nPlant store app - browse the plant catalogue and order on WhatsApp.\n\nCatalogue, order form and WhatsApp orders in one place.\n\nBuilt for phones, runs on a normal Android phone.\n\nWhatsApp +91 8848564359 with your requirement (website or app for your business).\n\n#Thiruvananthapuram #BusinessAutomation #KeralaStartup #SmallBusinessIndia #AppDevelopment"
         },
         "instagram": {
           "label": "Instagram caption",
-          "text": "If you sell plants, tuition, food or clothes from your phone, this is for you.\n\nWebsite and app build for small business - catalogue, order form, WhatsApp orders.\n\nYou get the catalogue, the order form and the WhatsApp button.\n\nWhatsApp +91 8848564359 with your requirement (your business type).\n\n#StartupIndia #Thiruvananthapuram #BusinessAutomation #KeralaStartup #SmallBusinessIndia #AppDevelopment #WebsiteDesign #DigitalKerala #BuildInPublic #MadeInIndia"
+          "text": "Your customer asks for the price on WhatsApp and you reply at midnight.\n\nPlant store app - browse the plant catalogue and order on WhatsApp.\n\nCatalogue, order form and WhatsApp orders in one place.\n\nBuilt for phones, runs on a normal Android phone.\n\nWhatsApp +91 8848564359 with your requirement (website or app for your business).\n\n#Thiruvananthapuram #BusinessAutomation #KeralaStartup #SmallBusinessIndia #AppDevelopment #WebsiteDesign #DigitalKerala #BuildInPublic #MadeInIndia #StartupIndia"
         },
         "x": {
           "label": "X post",
-          "text": "If you sell plants, tuition, food or clothes from your phone, this is for you.\nWhatsApp +91 8848564359\n#StartupIndia #Thiruvananthapuram"
+          "text": "Your customer asks for the price on WhatsApp and you reply at midnight.\nWhatsApp +91 8848564359\n#Thiruvananthapuram #BusinessAutomation"
         },
         "telegram": {
           "label": "Telegram channel",
-          "text": "If you sell plants, tuition, food or clothes from your phone, this is for you.\n\nWebsite and app build for small business - catalogue, order form, WhatsApp orders.\n\nYou get the catalogue, the order form and the WhatsApp button.\n\nWhatsApp +91 8848564359 with your requirement (your business type).\n\n#StartupIndia #Thiruvananthapuram #BusinessAutomation #KeralaStartup"
+          "text": "Your customer asks for the price on WhatsApp and you reply at midnight.\n\nPlant store app - browse the plant catalogue and order on WhatsApp.\n\nCatalogue, order form and WhatsApp orders in one place.\n\nWhatsApp +91 8848564359 with your requirement (website or app for your business).\n\n#Thiruvananthapuram #BusinessAutomation #KeralaStartup #SmallBusinessIndia"
         },
         "status": {
           "label": "WhatsApp status",
-          "text": "If you sell plants, tuition, food or clothes from your phone, this is for you."
+          "text": "Your customer asks for the price on WhatsApp and you reply at midnight."
         }
       },
       "extra": null,
@@ -133,14 +130,14 @@
         {
           "time": "0-3s",
           "shot": "Face to camera or product in hand, tight crop",
-          "onscreen": "If you sell plants, tuition, food or clothes from your phone, this is for you.",
-          "voice": "If you sell plants, tuition, food or clothes from your phone, this is for you."
+          "onscreen": "Your customer asks for the price on WhatsApp and you reply at midnight.",
+          "voice": "Your customer asks for the price on WhatsApp and you reply at midnight."
         },
         {
           "time": "3-8s",
           "shot": "Cut to product close-up, slow push in",
-          "onscreen": "Website and app build for small business - catalogue, order form, WhatsApp orders",
-          "voice": "Website and app build for small business - catalogue, order form, WhatsApp orders"
+          "onscreen": "Plant store app - browse the plant catalogue and order on WhatsApp",
+          "voice": "Plant store app - browse the plant catalogue and order on WhatsApp"
         },
         {
           "time": "8-15s",
@@ -159,23 +156,23 @@
     {
       "niche": "hiring",
       "label": "Hiring",
-      "angle": "how_it_works",
-      "hook": "How our hiring works: WhatsApp questions, then a video call, then a paid task.",
+      "angle": "role_spotlight",
+      "hook": "Hiring: Attendance Checking and Monitoring Executive. work from home.",
       "hooks": [
         {
-          "text": "How our hiring works: WhatsApp questions, then a video call, then a paid task.",
+          "text": "Hiring: Attendance Checking and Monitoring Executive. work from home.",
           "score": 2
         },
         {
-          "text": "No resume black hole. Here is the actual hiring flow.",
+          "text": "We need a Attendance Checking and Monitoring Executive. Work from home.",
           "score": 2
         },
         {
-          "text": "Apply, get a WhatsApp reply the same week.",
+          "text": "Attendance Checking and Monitoring Executive - performance based.",
           "score": 2
         }
       ],
-      "title": "Hiring AI Tools Expert | Thiruvananthapuram, Kerala | +91 8848564359",
+      "title": "Hiring Attendance Checking and Monitoring Executive | Thiruvananthapuram, Kerala | +91 8848564359",
       "trend": {
         "title": "Amazon Work From Home Job 2026 | FREE Laptop | Freshers Can Apply | Remote Job | Work From Home Jobs - YouTube",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95Q3JjTm5XVDlXaXRJendnQTdFTzdOQ3hFNXBQY2N2eE1VZm5rdGJzam1EeUZ5RkgxY0pIQlN1ZXNpM25BaDNhRldzLXN2aG5HRE9IdU1HX1ZsUFp2?oc=5",
@@ -184,23 +181,23 @@
       "platforms": {
         "facebook": {
           "label": "Facebook post / Marketplace",
-          "text": "How our hiring works: WhatsApp questions, then a video call, then a paid task.\n\nStep 1: send your name, city and role on WhatsApp.\n\nStep 2: short WhatsApp screening questions.\n\nStep 3: video call, then a small paid task.\n\nWhatsApp +91 8848564359 with your requirement (HIRE).\n\n#Commission #JobAlert #IndiaJobs #Hiring #WorkFromHome"
+          "text": "Hiring: Attendance Checking and Monitoring Executive. work from home.\n\nRole: Attendance Checking and Monitoring Executive.\n\nPay: performance based.\n\nWhere: work from home.\n\nSend your details on WhatsApp and we will call you.\n\nWhatsApp +91 8848564359 with your requirement (role name + your city).\n\n#JobAlert #IndiaJobs #Hiring #WorkFromHome #JobOpening"
         },
         "instagram": {
           "label": "Instagram caption",
-          "text": "How our hiring works: WhatsApp questions, then a video call, then a paid task.\n\nStep 1: send your name, city and role on WhatsApp.\n\nStep 2: short WhatsApp screening questions.\n\nStep 3: video call, then a small paid task.\n\nWhatsApp +91 8848564359 with your requirement (HIRE).\n\n#Commission #JobAlert #IndiaJobs #Hiring #WorkFromHome #JobOpening #SalesJobs #KeralaJobs #RemoteJobs #FresherJobs"
+          "text": "Hiring: Attendance Checking and Monitoring Executive. work from home.\n\nRole: Attendance Checking and Monitoring Executive.\n\nPay: performance based.\n\nWhere: work from home.\n\nSend your details on WhatsApp and we will call you.\n\nWhatsApp +91 8848564359 with your requirement (role name + your city).\n\n#JobAlert #IndiaJobs #Hiring #WorkFromHome #JobOpening #SalesJobs #KeralaJobs #RemoteJobs #FresherJobs #Commission"
         },
         "x": {
           "label": "X post",
-          "text": "How our hiring works: WhatsApp questions, then a video call, then a paid task.\nWhatsApp +91 8848564359\n#Commission #JobAlert"
+          "text": "Hiring: Attendance Checking and Monitoring Executive. work from home.\nWhatsApp +91 8848564359\n#JobAlert #IndiaJobs"
         },
         "telegram": {
           "label": "Telegram channel",
-          "text": "How our hiring works: WhatsApp questions, then a video call, then a paid task.\n\nStep 1: send your name, city and role on WhatsApp.\n\nStep 2: short WhatsApp screening questions.\n\nWhatsApp +91 8848564359 with your requirement (HIRE).\n\n#Commission #JobAlert #IndiaJobs #Hiring"
+          "text": "Hiring: Attendance Checking and Monitoring Executive. work from home.\n\nRole: Attendance Checking and Monitoring Executive.\n\nPay: performance based.\n\nWhatsApp +91 8848564359 with your requirement (role name + your city).\n\n#JobAlert #IndiaJobs #Hiring #WorkFromHome"
         },
         "status": {
           "label": "WhatsApp status",
-          "text": "How our hiring works: WhatsApp questions, then a video call, then a paid task."
+          "text": "Hiring: Attendance Checking and Monitoring Executive. work from home."
         }
       },
       "extra": null,
@@ -208,14 +205,14 @@
         {
           "time": "0-3s",
           "shot": "Face to camera or product in hand, tight crop",
-          "onscreen": "How our hiring works: WhatsApp questions, then a video call, then a paid task.",
-          "voice": "How our hiring works: WhatsApp questions, then a video call, then a paid task."
+          "onscreen": "Hiring: Attendance Checking and Monitoring Executive. work from home.",
+          "voice": "Hiring: Attendance Checking and Monitoring Executive. work from home."
         },
         {
           "time": "3-8s",
           "shot": "Cut to product close-up, slow push in",
-          "onscreen": "AI Tools Expert - performance based",
-          "voice": "AI Tools Expert - performance based"
+          "onscreen": "Attendance Checking and Monitoring Executive - performance based",
+          "voice": "Attendance Checking and Monitoring Executive - performance based"
         },
         {
           "time": "8-15s",
@@ -234,48 +231,48 @@
     {
       "niche": "cyravo",
       "label": "CYRAVO (app for sale)",
-      "angle": "build_story",
-      "hook": "I built a security scanner with no laptop and free tools.",
+      "angle": "what_it_does",
+      "hook": "CYRAVO SecureBuild AI: $4,999 negotiable.",
       "hooks": [
         {
-          "text": "I built a security scanner with no laptop and free tools.",
+          "text": "CYRAVO SecureBuild AI: $4,999 negotiable.",
+          "score": 4
+        },
+        {
+          "text": "An AI scanner that reads your app code and flags security holes.",
           "score": 2
         },
         {
-          "text": "What building CYRAVO taught me about shipping small.",
-          "score": 2
-        },
-        {
-          "text": "One year, one app, zero paid infrastructure.",
+          "text": "Before you ship, run one scan. That is the whole idea.",
           "score": 2
         }
       ],
       "title": "CYRAVO SecureBuild AI | AI app security scanner | $4,999 negotiable",
       "trend": {
-        "title": "Upcoming Critical PHP Security Release",
-        "link": "https://www.php.net/archive/2026.php",
-        "source": "Hacker News"
+        "title": "Replit Opens Daybreak Security Scanning Early Access - remio",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmhZOGZ6a1FDSlRreTBFQUhEUDM2SnB0QXgxZ2dkTHBva1hIV1p3T3Q4WFFBaFFLZEE1NzBRZFlxYlBXcFE1NnZ0YktaTGQyRE1tV1hMT0Z5OE1hNWFWTUYtTGUyYnFZd2swYjhZV3NkLTVuc1ZXc3ZVSW5KcjdXZXQ0UnFGQklRLXc?oc=5",
+        "source": "Google News"
       },
       "platforms": {
         "facebook": {
           "label": "Facebook post / Marketplace",
-          "text": "I built a security scanner with no laptop and free tools.\n\nCYRAVO SecureBuild AI - AI app security scanner. Sale includes source, brand, design assets and one week handover.\n\nHonest status: the scanner works, the rest is scaffolded and listed as such.\n\nWhatsApp +91 8848564359 with your requirement (CYRAVO).\n\n#Founder #SideProject #NoCode #SaaS #MicroSaaS"
+          "text": "CYRAVO SecureBuild AI: $4,999 negotiable.\n\nCYRAVO SecureBuild AI - AI app security scanner. Sale includes source, brand, design assets and one week handover.\n\nPlanner and security scanner work today. Other modules are scaffolded, and the listing says so.\n\nWhatsApp +91 8848564359 with your requirement (CYRAVO demo).\n\n#SideProject #NoCode #SaaS #MicroSaaS #Acquisition"
         },
         "instagram": {
           "label": "Instagram caption",
-          "text": "I built a security scanner with no laptop and free tools.\n\nCYRAVO SecureBuild AI - AI app security scanner. Sale includes source, brand, design assets and one week handover.\n\nHonest status: the scanner works, the rest is scaffolded and listed as such.\n\nWhatsApp +91 8848564359 with your requirement (CYRAVO).\n\n#Founder #SideProject #NoCode #SaaS #MicroSaaS #Acquisition #IndieHacker #BuildInPublic #AppSecurity #StartupForSale"
+          "text": "CYRAVO SecureBuild AI: $4,999 negotiable.\n\nCYRAVO SecureBuild AI - AI app security scanner. Sale includes source, brand, design assets and one week handover.\n\nPlanner and security scanner work today. Other modules are scaffolded, and the listing says so.\n\nWhatsApp +91 8848564359 with your requirement (CYRAVO demo).\n\n#SideProject #NoCode #SaaS #MicroSaaS #Acquisition #IndieHacker #BuildInPublic #AppSecurity #StartupForSale #Founder"
         },
         "x": {
           "label": "X post",
-          "text": "I built a security scanner with no laptop and free tools.\nWhatsApp +91 8848564359\n#Founder #SideProject"
+          "text": "CYRAVO SecureBuild AI: $4,999 negotiable.\nWhatsApp +91 8848564359\n#SideProject #NoCode"
         },
         "telegram": {
           "label": "Telegram channel",
-          "text": "I built a security scanner with no laptop and free tools.\n\nCYRAVO SecureBuild AI - AI app security scanner. Sale includes source, brand, design assets and one week handover.\n\nHonest status: the scanner works, the rest is scaffolded and listed as such.\n\nWhatsApp +91 8848564359 with your requirement (CYRAVO).\n\n#Founder #SideProject #NoCode #SaaS"
+          "text": "CYRAVO SecureBuild AI: $4,999 negotiable.\n\nCYRAVO SecureBuild AI - AI app security scanner. Sale includes source, brand, design assets and one week handover.\n\nPlanner and security scanner work today. Other modules are scaffolded, and the listing says so.\n\nWhatsApp +91 8848564359 with your requirement (CYRAVO demo).\n\n#SideProject #NoCode #SaaS #MicroSaaS"
         },
         "status": {
           "label": "WhatsApp status",
-          "text": "I built a security scanner with no laptop and free tools."
+          "text": "CYRAVO SecureBuild AI: $4,999 negotiable."
         }
       },
       "extra": null,
@@ -283,8 +280,8 @@
         {
           "time": "0-3s",
           "shot": "Face to camera or product in hand, tight crop",
-          "onscreen": "I built a security scanner with no laptop and free tools.",
-          "voice": "I built a security scanner with no laptop and free tools."
+          "onscreen": "CYRAVO SecureBuild AI: $4,999 negotiable.",
+          "voice": "CYRAVO SecureBuild AI: $4,999 negotiable."
         },
         {
           "time": "3-8s",
@@ -327,7 +324,7 @@
       {
         "brand": "Influencers of India",
         "url": "https://www.influencersinindia.com/",
-        "status": "unreachable (URLError: <urlopen error [Errno 101] Network is unreachable>)",
+        "status": "unreachable (HTTP 403)",
         "changed": false,
         "found": [],
         "blocked": [],
@@ -364,12 +361,6 @@
         "date": "02 Dec 2026"
       },
       {
-        "title": "Instagram Money Calculator | Estimated Instagram Influencer Earnings per Post - Influencer Marketing Hub",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zTnZqRmZjUnJNNl9XX3FOeXBLYlFzNVMtOUdzcXVGQkxEWjQ4R296STMwNk9OQk5SNVY2SlZETjVnTm52eXRGREp5ZlFPajNGeC1ueVJ6cTJtZFNncFVBRFFTempaS08yVnlUd3drOA?oc=5",
-        "source": "Google News",
-        "date": "11 Dec 2026"
-      },
-      {
         "title": "Bengaluru content creator says, 'I crossed Rs 10 lakh in October,' revealing how 16 brand deals, Durga Pu - The Times of India",
         "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPNGVCYTcxR2pGMlJ0TkdoT0hMekZNVG03Rk14V1VFWkVhdEltczRVWkwzc2VQMTBaT2llWVVWUnh0MmxXb3FjcFRjeW1CZWQtUHpJY0lHNHNlVmJ4bkpsSTB2STJJQjVzR3BDVEZRZVJpVTNhOTNseExOd3RJa0QxRTNiWGI1SE55VlR0QXkzeFFvZ29jVG9zRElfbms4bEJlLW5PUUZEVl9DS0xvUDRhYzQzOWxiYTdVdktLYi0yM3BuWjhaOGgwMVg1SlNkUWhnV1ptcHBCSExiYUcwcEtuMmNndnpORUJvYTNOd0RJQmk4TTJxbUlZQnZXUVdEYVZ4NnRFR1A4a2Y2YVppTU1PUmpvai1yRDZPQ2RnWnVhTndsMnp5eVhVQmUwMWJkRFVDbUpZMFR1T3ZkS1dmLUY2M0t2aE55M3Ftay02MmZ6MURyLVFfX29pS3hLVHE1SnlnUTk0TXZMaU3SAe4CQVVfeXFMUHBZM1lhRjY2WUdrVkFXenloamxja3JEZ0h6VmNnWVU0NTdpbXVneGNETkJBdXRSUTh6dm83NUxaUURuUDVyNUVJd0tWQWVDcHZ4RndlQXdvZWdVaUtCaVUyeXBCMHA4dnRKWmZYNEoxRllXSGRRMmpwcmJfMmRmWmtNazFjeTNQa251ejdsWFMwU0xab0pzWHJ5RmRyNE1CR0ozVTdzVUMzOEF3QzVRd0pHdHFmb09QcXFiQTF0SnoxbEhURE9oYXh6bHFNaEFtbTM4QlhHeFFhaktqZkZKX2gxX3NuT3R2QnhSSXBMOGtfdU81SzhmMW4yWlg2VmE0TFJmQVQ5N0N3aWk3WkZJMk02amRzaDFhQmpDVjJ2Z1NSQVpiNE51T09kVU0tSjY1R0c5UEcwOHBVYjYzNGhWT0lCN012VzdPOFZKOTdockY2LTZYSlZXOTItcVZxNlhvaVdiY0pERm9vYno2NVpn?oc=5",
         "source": "Google News",
@@ -382,16 +373,22 @@
         "date": "01 Jul 2026"
       },
       {
+        "title": "Instagram Money Calculator | Estimated Instagram Influencer Earnings per Post - Influencer Marketing Hub",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zTnZqRmZjUnJNNl9XX3FOeXBLYlFzNVMtOUdzcXVGQkxEWjQ4R296STMwNk9OQk5SNVY2SlZETjVnTm52eXRGREp5ZlFPajNGeC1ueVJ6cTJtZFNncFVBRFFTempaS08yVnlUd3drOA?oc=5",
+        "source": "Google News",
+        "date": "11 Dec 2026"
+      },
+      {
         "title": "Bringing brands and creators together to help you earn more - blog.google",
         "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRXJtQXpseEpybWR6Q1JTVW1zRDJ4T0NkaV94aHltTzc4RlJHWWJZY0JMRUN2dDdTenBEbEg5YVBlNkd2a0ZzaTdOTUo3cUVxSl9DQzl5aktwVzNGQ0lIX0ViQ0otVE9iUmt6aFVvcHJGWmpOWFJnMU16UU5iME1RclJnRDBjNEdjM3pUMDJPcmNjbm1PbDFlXzdsUmhpMnBvWWh4MWx4VHktbXJGRU1F?oc=5",
         "source": "Google News",
         "date": "24 Sep 2026"
       },
       {
-        "title": "YouTube widens Creator Partnerships API for AI-led creator campaigns - Storyboard18",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcmN4UjN6amxYalNhU0hXeGcwLUFQbVd0bHVnaGlsb3gtdGl2dUhaZldGd0p4RVVKVEUyNWZpQzNWZVZuaVNqYmZ0dGRENlZHVmZvaF9NZmNrQ0ozN2ZBT0lDMEFvX2hKVUd5TVZQTDFPbGVoUFlydkdvQXI3dEhQRkVsQjltejNYcE4wLXFUTmRoUHdYeXdxZmNHWnpZejJlSlJjTTh0NTlCaEQ1VGlzV0l2N0VobHlkZnfSAb8BQVVfeXFMTUVoWlBJSVpTMkVKSDNLOC1vVnlJdjVhc0xFQVF6eXh3UUdHWExtUmZjS190RWlXU2RZR19NWXBib1J0MFlSREs0TzJmRF94V3FSSUJzWFlhTFlEU1lCVkE2OHk1MDdBUlMydEgyQ2xkY0NaV0lnT3hnVGZURjNuWjJiNV9LTXdGLU1BR19uY1pKMTZrMzZ4Vk1mbHBzQ3A2WmhSSG5ZWUM3M2lyMXFSc0U2eGpkSnFiSnhJR1VVdTA?oc=5",
+        "title": "Shark Tank India 6 Launches Content Creator Special for Entrepreneurs - Storyboard18",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdUdrYkp0bUJLVXBJSE1wZzVjaExxZXQzRjB4X2t3aE01enlfOXVoUlIxdTVqdlFLdEdrQkxwN3ExbmdnVVEzZk51LXpUbTNhb01ha0wzZEpUMk9NSHdXaUxLdkdWQmRDaHJfWXNiWUs3ZGVna2N3bWk2aUNIMzNWVTRfVjF5Uk0xX2drcE5uaWFWS0dKQ1FkN0xwVTFXUHhFV01IMnlOcHVmM3Z2VTgwS0xVNWNodVRhVTJSUdIBwgFBVV95cUxOOUwtejdIbWUyQ2tNeGd1WmZfdjhvM1l3MnoxSWVfaGZmQ3pzc3BNdFZLQk9LekxTRDJZYWJCNE5KRDRqWlhYai1oSXpKZUlDQmZJM3BJbGpqS0pKTWg1T1pMbkpjSDg1NGdUUm1yODVBTU9zVDhNSFV3cy1ZZzF3a1lxbTZ4YnNXd1ljcWlVbmRUZTJlVGNYQjlsT3dWNTNQSHlCdV9mS1JpREw0NGpoZzhGNnZtOXdpRnBsSER6T3VSUQ?oc=5",
         "source": "Google News",
-        "date": "04 Sep 2026"
+        "date": "20 Nov 2026"
       },
       {
         "title": "MARS Cosmetics brings top creators together to rethink brand partnerships - Indian Television Dot Com",
@@ -432,6 +429,48 @@
     ],
     "offers": [
       {
+        "brand": "Garnier Color Naturals",
+        "title": "Garnier Color Naturals PR Barter Collaboration",
+        "kind": "Barter",
+        "pays": "",
+        "follower_rule": "No Followers Criteria",
+        "no_minimum": true,
+        "pro_only": false,
+        "line": "Garnier Color Naturals PR Barter Collaboration",
+        "source": "CollabForms by Collancer",
+        "url": "https://www.collabformsbycollancer.online/",
+        "key": "15fa079ad50c",
+        "new": true
+      },
+      {
+        "brand": "Naaptol",
+        "title": "Naaptol Barter Collaboration",
+        "kind": "Barter",
+        "pays": "",
+        "follower_rule": "No Followers Criteria",
+        "no_minimum": true,
+        "pro_only": false,
+        "line": "Naaptol Barter Collaboration",
+        "source": "CollabForms by Collancer",
+        "url": "https://www.collabformsbycollancer.online/",
+        "key": "6c48d9335f6f",
+        "new": true
+      },
+      {
+        "brand": "HK Vitals",
+        "title": "HK Vitals Barter Collaboration",
+        "kind": "Barter",
+        "pays": "",
+        "follower_rule": "No Followers Criteria",
+        "no_minimum": true,
+        "pro_only": false,
+        "line": "HK Vitals Barter Collaboration",
+        "source": "CollabForms by Collancer",
+        "url": "https://www.collabformsbycollancer.online/",
+        "key": "bff33a4588a6",
+        "new": true
+      },
+      {
         "brand": "Denver",
         "title": "Denver Perfumes Paid Collaboration",
         "kind": "Paid",
@@ -443,7 +482,7 @@
         "source": "CollabForms by Collancer",
         "url": "https://www.collabformsbycollancer.online/",
         "key": "2227f436bc60",
-        "new": true
+        "new": false
       },
       {
         "brand": "Libas Barter Collaboration",
@@ -668,48 +707,6 @@
         "url": "https://www.collabformsbycollancer.online/",
         "key": "19fc04fed41f",
         "new": false
-      },
-      {
-        "brand": "Plix",
-        "title": "Plix Pumpkin PR Official Form",
-        "kind": "Barter",
-        "pays": "",
-        "follower_rule": "No followers criteria",
-        "no_minimum": true,
-        "pro_only": false,
-        "line": "Plix Pumpkin PR Official Form",
-        "source": "CollabForms by Collancer",
-        "url": "https://www.collabformsbycollancer.online/",
-        "key": "e667ed1202fa",
-        "new": false
-      },
-      {
-        "brand": "d'Alba",
-        "title": "d'Alba India Official Barter Collaboration",
-        "kind": "Barter",
-        "pays": "",
-        "follower_rule": "No followers criteria",
-        "no_minimum": true,
-        "pro_only": false,
-        "line": "d'Alba India Official Barter Collaboration",
-        "source": "CollabForms by Collancer",
-        "url": "https://www.collabformsbycollancer.online/",
-        "key": "06a2c01f1a24",
-        "new": false
-      },
-      {
-        "brand": "Joyun",
-        "title": "Joyun Viral PR Package (official)",
-        "kind": "Barter",
-        "pays": "",
-        "follower_rule": "No followers criteria",
-        "no_minimum": true,
-        "pro_only": false,
-        "line": "Joyun Viral PR Package (official)",
-        "source": "CollabForms by Collancer",
-        "url": "https://www.collabformsbycollancer.online/",
-        "key": "e6826bae296c",
-        "new": false
       }
     ]
   },
@@ -732,7 +729,7 @@
     {
       "name": "Google News (collabs)",
       "ok": true,
-      "detail": "122 items"
+      "detail": "129 items"
     }
   ],
   "log": [
@@ -740,19 +737,19 @@
     "hackernews ok -> 15",
     "news ok 'indoor plants India' -> 100",
     "news ok 'houseplants trending' -> 100",
-    "news ok 'gardening Kerala' -> 87",
+    "news ok 'gardening Kerala' -> 88",
     "news ok 'rare plants India nursery' -> 79",
     "news ok 'Kerala startup app launch' -> 79",
     "news ok 'small business website India' -> 78",
-    "news ok 'RTO services online Kerala' -> 60",
+    "news ok 'RTO services online Kerala' -> 58",
     "news ok 'work from home jobs India' -> 100",
-    "news ok 'remote sales jobs India hiring' -> 76",
+    "news ok 'remote sales jobs India hiring' -> 77",
     "news ok 'micro saas acquisition' -> 52",
     "news ok 'indie hacker app sale' -> 3",
     "news ok 'app security scanner' -> 100",
     "news ok 'brand collaboration creators India apply' -> 77",
     "news ok 'influencer barter collaboration India' -> 45",
-    "news FAIL 'UGC creator casting call India' (HTTP 429)",
+    "news ok 'UGC creator casting call India' -> 7",
     "plants: 2 trend matches",
     "card ok plants.png",
     "apps: 2 trend matches",
@@ -762,9 +759,9 @@
     "cyravo: 2 trend matches",
     "card ok cyravo.png",
     "collab render CollabForms by Collancer -> rendered",
-    "collab ok CollabForms by Collancer (9843 chars, changed=True)",
-    "collab FAIL Influencers of India (URLError: <urlopen error [Errno 101] Network is unreachable>)",
-    "collab ok The Influencer Program casting calls (35763 chars, changed=True)",
-    "collab offers: 56 parsed, 29 pass the follower filter"
+    "collab ok CollabForms by Collancer (10314 chars, changed=True)",
+    "collab FAIL Influencers of India (HTTP 403)",
+    "collab ok The Influencer Program casting calls (41050 chars, changed=True)",
+    "collab offers: 61 parsed, 32 pass the follower filter"
   ]
 }
