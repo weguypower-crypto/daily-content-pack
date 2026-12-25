@@ -1,17 +1,18 @@
 {
-  "run_at": "2026-12-24T08:05:16.683651+05:30",
-  "businesses": 397,
-  "no_website": 237,
-  "weak_or_broken": 128,
+  "run_at": "2026-12-25T08:05:06.493895+05:30",
+  "businesses": 413,
+  "no_website": 249,
+  "weak_or_broken": 132,
   "leads": 40,
   "statuses": {
+    "NO_WEBSITE": 249,
     "LIVE_OK": 32,
-    "NO_WEBSITE": 237,
+    "LIVE_WEAK": 68,
+    "SOCIAL_ONLY": 9,
     "THIN": 7,
-    "LIVE_WEAK": 67,
-    "DEAD": 33,
-    "HTTP_404": 5,
-    "SOCIAL_ONLY": 7,
+    "DEAD": 32,
+    "HTTP_503": 1,
+    "HTTP_404": 6,
     "HTTP_403": 8,
     "TIMEOUT": 1
   }
