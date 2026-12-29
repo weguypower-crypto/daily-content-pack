@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-28T08:02:56.314849+05:30",
+  "run_at": "2026-12-29T08:03:05.408871+05:30",
   "businesses": 418,
   "no_website": 252,
   "weak_or_broken": 125,
@@ -7,10 +7,10 @@
   "statuses": {
     "NO_WEBSITE": 252,
     "LIVE_OK": 41,
-    "LIVE_WEAK": 70,
+    "LIVE_WEAK": 71,
     "SOCIAL_ONLY": 9,
     "THIN": 7,
-    "DEAD": 26,
+    "DEAD": 25,
     "HTTP_503": 1,
     "HTTP_404": 6,
     "HTTP_403": 5,
