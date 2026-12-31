@@ -30,7 +30,8 @@ jobs:
           if [ "${{ inputs.force }}" = "true" ]; then
             echo "skip=false" >> "$GITHUB_OUTPUT"
             echo "Forced run."
-          elif [ -f last_run.json ] && grep -q "\"run_at\": \"$today" last_run.json; then
+          elif { [ -f last_run.json ] && grep -q "\"run_at\": \"$today" last_run.json; } \
+            || { [ -f summary.md ] && head -1 summary.md | grep -q "$today"; }; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
             echo "Already ran today ($today) - nothing to do."
           else
