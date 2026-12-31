@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T08:18:09.405290+05:30",
+  "generated_at": "2026-12-31T11:43:31.279437+05:30",
   "language": "Hindi",
   "drafts": [
     {
@@ -328,7 +328,7 @@
         "brand": "Influencers of India",
         "url": "https://www.influencersinindia.com/",
         "status": "read ok",
-        "changed": true,
+        "changed": false,
         "found": [
           "product",
           "ugc"
@@ -340,7 +340,7 @@
         "brand": "The Influencer Program casting calls",
         "url": "https://theinfluencerprogram.com/casting-calls/",
         "status": "read ok",
-        "changed": true,
+        "changed": false,
         "found": [
           "no follower",
           "paid",
@@ -421,10 +421,10 @@
         "date": "04 Sep 2026"
       },
       {
-        "title": "How brands are finding the right creator collaboration - Exchange4Media",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWDZqSENaa05FdUVvNU03azJCTF9vS0pRQzZtY25WZ3U4V0VIcXF3bEtzRFZRNDFfV1VMZUg1b0pQRmJ6WnNXTEJLUGFvT2taR1VheTdEb0dFeU1DNFpSaVM0dGJzRlEyU2x2YlJkajRFU1hSaHB2OVhuckpBcHNfUzJrRWE3Vlc1Z0JUbWpENk1HSV92bVA3Z0RQWEJ2WE9NV0RualRtMkpKUjVWNUtTa015Z3NOTTNL?oc=5",
+        "title": "How to Make Money on YouTube: 2027 Guide - Shopify",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsR0kyT0gwRE1fQ1dEZFE5SDVjbTJQbFpqUXlCTXNGY2ExbkpGcUpqbWV1Ti1SODBWLWx2WEx3T2ZCYzNYRnlLZG1uc3EydDJ3ZzNUc1RFWnNpcGtZdF9lUi0wY2NiOFplYjgxV3RxNHB3RWFrYUNZcDl3?oc=5",
         "source": "Google News",
-        "date": "30 May 2026"
+        "date": "10 Dec 2026"
       }
     ],
     "rules": [
@@ -446,7 +446,7 @@
         "source": "CollabForms by Collancer",
         "url": "https://www.collabformsbycollancer.online/",
         "key": "0a462480d7ec",
-        "new": true
+        "new": false
       },
       {
         "brand": "Face Soap",
@@ -460,7 +460,7 @@
         "source": "CollabForms by Collancer",
         "url": "https://www.collabformsbycollancer.online/",
         "key": "45e3c8f5bd4c",
-        "new": true
+        "new": false
       },
       {
         "brand": "Dot & Key",
@@ -586,7 +586,7 @@
         "source": "CollabForms by Collancer",
         "url": "https://www.collabformsbycollancer.online/",
         "key": "ca0905197e4b",
-        "new": true
+        "new": false
       },
       {
         "brand": "L'Oréal Paris",
@@ -725,7 +725,7 @@
     {
       "name": "Google News (niches)",
       "ok": true,
-      "detail": "928 items"
+      "detail": "926 items"
     },
     {
       "name": "Hacker News",
@@ -735,7 +735,7 @@
     {
       "name": "Google News (collabs)",
       "ok": true,
-      "detail": "113 items"
+      "detail": "117 items"
     }
   ],
   "log": [
@@ -743,19 +743,19 @@
     "hackernews ok -> 15",
     "news ok 'indoor plants India' -> 100",
     "news ok 'houseplants trending' -> 100",
-    "news ok 'gardening Kerala' -> 89",
+    "news ok 'gardening Kerala' -> 88",
     "news ok 'rare plants India nursery' -> 71",
-    "news ok 'Kerala startup app launch' -> 79",
+    "news ok 'Kerala startup app launch' -> 78",
     "news ok 'small business website India' -> 78",
-    "news ok 'RTO services online Kerala' -> 77",
+    "news ok 'RTO services online Kerala' -> 78",
     "news ok 'work from home jobs India' -> 100",
     "news ok 'remote sales jobs India hiring' -> 77",
-    "news ok 'micro saas acquisition' -> 54",
+    "news ok 'micro saas acquisition' -> 53",
     "news ok 'indie hacker app sale' -> 3",
     "news ok 'app security scanner' -> 100",
     "news ok 'brand collaboration creators India apply' -> 78",
-    "news ok 'influencer barter collaboration India' -> 30",
-    "news ok 'UGC creator casting call India' -> 5",
+    "news ok 'influencer barter collaboration India' -> 33",
+    "news ok 'UGC creator casting call India' -> 6",
     "plants: 2 trend matches",
     "card ok plants.png",
     "apps: 2 trend matches",
@@ -765,9 +765,9 @@
     "cyravo: 2 trend matches",
     "card ok cyravo.png",
     "collab render CollabForms by Collancer -> rendered",
-    "collab ok CollabForms by Collancer (15368 chars, changed=True)",
-    "collab ok Influencers of India (3478 chars, changed=True)",
-    "collab ok The Influencer Program casting calls (51281 chars, changed=True)",
-    "collab offers: 110 parsed, 54 pass the follower filter"
+    "collab ok CollabForms by Collancer (15506 chars, changed=True)",
+    "collab ok Influencers of India (3478 chars, changed=False)",
+    "collab ok The Influencer Program casting calls (51281 chars, changed=False)",
+    "collab offers: 112 parsed, 54 pass the follower filter"
   ]
 }
